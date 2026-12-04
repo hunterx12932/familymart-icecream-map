@@ -1,0 +1,4034 @@
+{
+  "source": "https://www.family.com.tw/Marketing/storemap/inquiry_iceCream.aspx",
+  "api_endpoint": "https://api.map.com.tw/net/familyShop.aspx",
+  "city": "高雄市",
+  "scope": "full_city",
+  "areas_queried": [
+    "新興區",
+    "前金區",
+    "苓雅區",
+    "鹽埕區",
+    "鼓山區",
+    "旗津區",
+    "前鎮區",
+    "三民區",
+    "楠梓區",
+    "小港區",
+    "左營區",
+    "仁武區",
+    "大社區",
+    "岡山區",
+    "路竹區",
+    "阿蓮區",
+    "燕巢區",
+    "橋頭區",
+    "梓官區",
+    "彌陀區",
+    "永安區",
+    "湖內區",
+    "鳳山區",
+    "大寮區",
+    "林園區",
+    "鳥松區",
+    "大樹區",
+    "旗山區",
+    "美濃區",
+    "六龜區",
+    "內門區",
+    "杉林區",
+    "甲仙區",
+    "桃源區",
+    "茄萣區"
+  ],
+  "updated_at": "2026-12-02T21:45:32+08:00",
+  "total_stores_scanned": 405,
+  "ice_cream_store_count": 210,
+  "district_counts": {
+    "新興區": 4,
+    "前金區": 3,
+    "苓雅區": 18,
+    "鹽埕區": 3,
+    "鼓山區": 15,
+    "旗津區": 1,
+    "前鎮區": 13,
+    "三民區": 24,
+    "楠梓區": 20,
+    "小港區": 8,
+    "左營區": 17,
+    "仁武區": 7,
+    "大社區": 4,
+    "岡山區": 6,
+    "路竹區": 4,
+    "阿蓮區": 2,
+    "燕巢區": 2,
+    "橋頭區": 3,
+    "梓官區": 2,
+    "彌陀區": 1,
+    "湖內區": 3,
+    "鳳山區": 28,
+    "大寮區": 8,
+    "林園區": 2,
+    "鳥松區": 2,
+    "大樹區": 3,
+    "旗山區": 1,
+    "美濃區": 1,
+    "六龜區": 1,
+    "內門區": 1,
+    "杉林區": 1,
+    "茄萣區": 2
+  },
+  "stores": [
+    {
+      "store_id": "022689",
+      "service_id": "17814",
+      "name": "全家高雄尚義店",
+      "city": "高雄市",
+      "district": "新興區",
+      "postal_code": "800",
+      "road": "中正二路",
+      "address": "高雄市新興區中正二路２２０號１樓",
+      "address_normalized": "高雄市新興區中正二路220號1樓",
+      "lat": 22.630702,
+      "lng": 120.315188,
+      "phone": "07-2231461",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "ice",
+        "twoice"
+      ]
+    },
+    {
+      "store_id": "023458",
+      "service_id": "17193",
+      "name": "全家高雄文橫店",
+      "city": "高雄市",
+      "district": "新興區",
+      "postal_code": "800",
+      "road": "文橫二路",
+      "address": "高雄市新興區文橫二路１６６之１號一樓",
+      "address_normalized": "高雄市新興區文橫二路166之1號一樓",
+      "lat": 22.623517,
+      "lng": 120.303688,
+      "phone": "07-2820506",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "025287",
+      "service_id": "63326",
+      "name": "全家高雄森華店",
+      "city": "高雄市",
+      "district": "新興區",
+      "postal_code": "800",
+      "road": "林森一路",
+      "address": "高雄市新興區林森一路１９６號",
+      "address_normalized": "高雄市新興區林森一路196號",
+      "lat": 22.632159,
+      "lng": 120.305054,
+      "phone": "07-2364729",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "026027",
+      "service_id": "50219",
+      "name": "全家高雄福華店",
+      "city": "高雄市",
+      "district": "新興區",
+      "postal_code": "800",
+      "road": "七賢一路",
+      "address": "高雄市新興區七賢一路３０１號壹樓角窗部份",
+      "address_normalized": "高雄市新興區七賢一路301號壹樓角窗部份",
+      "lat": 22.633944,
+      "lng": 120.308697,
+      "phone": "07-2360858",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "twoice"
+      ]
+    },
+    {
+      "store_id": "020198",
+      "service_id": "17112",
+      "name": "全家高雄榮安店",
+      "city": "高雄市",
+      "district": "前金區",
+      "postal_code": "801",
+      "road": "自強一路",
+      "address": "高雄市前金區自強一路６０，６２，６４號１樓",
+      "address_normalized": "高雄市前金區自強一路60，62，64號1樓",
+      "lat": 22.630763,
+      "lng": 120.293497,
+      "phone": "07-2827415",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "022881",
+      "service_id": "62881",
+      "name": "全家高雄天河店",
+      "city": "高雄市",
+      "district": "前金區",
+      "postal_code": "801",
+      "road": "市中一路",
+      "address": "高雄市前金區市中一路９９號一樓部分範圍",
+      "address_normalized": "高雄市前金區市中一路99號一樓部分範圍",
+      "lat": 22.623101,
+      "lng": 120.292243,
+      "phone": "07-2417251",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "024020",
+      "service_id": "59127",
+      "name": "全家高雄樂活店",
+      "city": "高雄市",
+      "district": "前金區",
+      "postal_code": "801",
+      "road": "中華三路",
+      "address": "高雄市前金區中華三路１４６號中華大樓一樓Ａ室",
+      "address_normalized": "高雄市前金區中華三路146號中華大樓一樓A室",
+      "lat": 22.631115,
+      "lng": 120.295539,
+      "phone": "07-2851596",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "017568",
+      "service_id": "54152",
+      "name": "全家高雄廣泉店",
+      "city": "高雄市",
+      "district": "苓雅區",
+      "postal_code": "802",
+      "road": "廣州一街",
+      "address": "高雄市苓雅區廣州一街１２７號一樓",
+      "address_normalized": "高雄市苓雅區廣州一街127號一樓",
+      "lat": 22.623042,
+      "lng": 120.317559,
+      "phone": "07-7220774",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "018196",
+      "service_id": "17423",
+      "name": "全家高雄輔仁店",
+      "city": "高雄市",
+      "district": "苓雅區",
+      "postal_code": "802",
+      "road": "正大路",
+      "address": "高雄市苓雅區正大路７９號；輔仁路２２９號",
+      "address_normalized": "高雄市苓雅區正大路79號；輔仁路229號",
+      "lat": 22.632829,
+      "lng": 120.333992,
+      "phone": "07-7522089",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "twoice"
+      ]
+    },
+    {
+      "store_id": "019695",
+      "service_id": "17932",
+      "name": "全家高雄實踐店",
+      "city": "高雄市",
+      "district": "苓雅區",
+      "postal_code": "802",
+      "road": "和平一路",
+      "address": "高雄市苓雅區同慶里和平一路１３０號一樓",
+      "address_normalized": "高雄市苓雅區同慶里和平一路130號一樓",
+      "lat": 22.627184,
+      "lng": 120.319419,
+      "phone": "07-2265917",
+      "ice_cream_type": "雙口味、特殊造型",
+      "ice_cream_tags": [
+        "twoice",
+        "famiice"
+      ]
+    },
+    {
+      "store_id": "020307",
+      "service_id": "60307",
+      "name": "全家高雄成興店",
+      "city": "高雄市",
+      "district": "苓雅區",
+      "postal_code": "802",
+      "road": "成功一路",
+      "address": "高雄市苓雅區成功一路６８號壹樓",
+      "address_normalized": "高雄市苓雅區成功一路68號壹樓",
+      "lat": 22.613514,
+      "lng": 120.29824,
+      "phone": "07-2693676",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "021225",
+      "service_id": "61225",
+      "name": "全家高雄福祥店",
+      "city": "高雄市",
+      "district": "苓雅區",
+      "postal_code": "802",
+      "road": "明德街",
+      "address": "高雄市苓雅區明德街１２３號",
+      "address_normalized": "高雄市苓雅區明德街123號",
+      "lat": 22.624223,
+      "lng": 120.330133,
+      "phone": "07-7262968",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "021347",
+      "service_id": "58606",
+      "name": "全家高雄真愛店",
+      "city": "高雄市",
+      "district": "苓雅區",
+      "postal_code": "802",
+      "road": "新光路",
+      "address": "高雄市苓雅區新光路４０號",
+      "address_normalized": "高雄市苓雅區新光路40號",
+      "lat": 22.61169,
+      "lng": 120.301891,
+      "phone": "07-2691916",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "023633",
+      "service_id": "63633",
+      "name": "全家高雄藝文店",
+      "city": "高雄市",
+      "district": "苓雅區",
+      "postal_code": "802",
+      "road": "林德街",
+      "address": "高雄市苓雅區林德街３３號",
+      "address_normalized": "高雄市苓雅區林德街33號",
+      "lat": 22.624183,
+      "lng": 120.318081,
+      "phone": "07-7214627",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "023828",
+      "service_id": "17750",
+      "name": "全家高雄武仁店",
+      "city": "高雄市",
+      "district": "苓雅區",
+      "postal_code": "802",
+      "road": "武仁街",
+      "address": "高雄市苓雅區武仁街９５號一樓",
+      "address_normalized": "高雄市苓雅區武仁街95號一樓",
+      "lat": 22.62023,
+      "lng": 120.334226,
+      "phone": "07-7238451",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "024062",
+      "service_id": "17111",
+      "name": "全家高雄五福店",
+      "city": "高雄市",
+      "district": "苓雅區",
+      "postal_code": "802",
+      "road": "五福一路",
+      "address": "高雄市苓雅區五福一路１５３號",
+      "address_normalized": "高雄市苓雅區五福一路153號",
+      "lat": 22.626705,
+      "lng": 120.312393,
+      "phone": "07-2290512",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "024648",
+      "service_id": "63409",
+      "name": "全家高雄澄佳店",
+      "city": "高雄市",
+      "district": "苓雅區",
+      "postal_code": "802",
+      "road": "建國一路",
+      "address": "高雄市苓雅區建國一路３號１樓",
+      "address_normalized": "高雄市苓雅區建國一路3號1樓",
+      "lat": 22.628228,
+      "lng": 120.342545,
+      "phone": "07-7405531",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "024686",
+      "service_id": "53517",
+      "name": "全家高雄武聖店",
+      "city": "高雄市",
+      "district": "苓雅區",
+      "postal_code": "802",
+      "road": "武廟路",
+      "address": "高雄市苓雅區武廟路１３３號",
+      "address_normalized": "高雄市苓雅區武廟路133號",
+      "lat": 22.631041,
+      "lng": 120.326894,
+      "phone": "07-7228004",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "024842",
+      "service_id": "18551",
+      "name": "全家高雄福山店",
+      "city": "高雄市",
+      "district": "苓雅區",
+      "postal_code": "802",
+      "road": "福德三路",
+      "address": "高雄市苓雅區福德三路２２６號",
+      "address_normalized": "高雄市苓雅區福德三路226號",
+      "lat": 22.627501,
+      "lng": 120.327283,
+      "phone": "07-7225460",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "024871",
+      "service_id": "64871",
+      "name": "全家高雄亞灣店",
+      "city": "高雄市",
+      "district": "苓雅區",
+      "postal_code": "802",
+      "road": "苓中路",
+      "address": "高雄市苓雅區苓中路２０１號",
+      "address_normalized": "高雄市苓雅區苓中路201號",
+      "lat": 22.615143,
+      "lng": 120.29369,
+      "phone": "07-2692662",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "024887",
+      "service_id": "51088",
+      "name": "全家高雄新義店",
+      "city": "高雄市",
+      "district": "苓雅區",
+      "postal_code": "802",
+      "road": "正義路",
+      "address": "高雄市苓雅區正義路１７６號壹樓",
+      "address_normalized": "高雄市苓雅區正義路176號壹樓",
+      "lat": 22.631535,
+      "lng": 120.34003,
+      "phone": "07-7491018",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "025097",
+      "service_id": "50702",
+      "name": "全家高雄亞太店",
+      "city": "高雄市",
+      "district": "苓雅區",
+      "postal_code": "802",
+      "road": "三多四路",
+      "address": "高雄市苓雅區三多四路６５號壹樓",
+      "address_normalized": "高雄市苓雅區三多四路65號壹樓",
+      "lat": 22.612828,
+      "lng": 120.301758,
+      "phone": "07-2691476",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "025228",
+      "service_id": "19429",
+      "name": "全家高雄豐強店",
+      "city": "高雄市",
+      "district": "苓雅區",
+      "postal_code": "802",
+      "road": "苓雅二路",
+      "address": "高雄市苓雅區苓雅二路１０８號一、二、三樓",
+      "address_normalized": "高雄市苓雅區苓雅二路108號一、二、三樓",
+      "lat": 22.61718,
+      "lng": 120.29821,
+      "phone": "07-3384961",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "025715",
+      "service_id": "52222",
+      "name": "全家高雄忠孝店",
+      "city": "高雄市",
+      "district": "苓雅區",
+      "postal_code": "802",
+      "road": "三多三路",
+      "address": "高雄市苓雅區三多三路１６８號壹樓",
+      "address_normalized": "高雄市苓雅區三多三路168號壹樓",
+      "lat": 22.615877,
+      "lng": 120.309344,
+      "phone": "07-3317931",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "ice",
+        "twoice"
+      ]
+    },
+    {
+      "store_id": "026478",
+      "service_id": "63222",
+      "name": "全家高雄全盈店",
+      "city": "高雄市",
+      "district": "苓雅區",
+      "postal_code": "802",
+      "road": "四維四路",
+      "address": "高雄市苓雅區四維四路３號一樓",
+      "address_normalized": "高雄市苓雅區四維四路3號一樓",
+      "lat": 22.616476,
+      "lng": 120.302439,
+      "phone": "07-3384695",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "010836",
+      "service_id": "50836",
+      "name": "全家高雄新樂店",
+      "city": "高雄市",
+      "district": "鹽埕區",
+      "postal_code": "803",
+      "road": "新樂街",
+      "address": "高雄市鹽埕區新樂街２３８號",
+      "address_normalized": "高雄市鹽埕區新樂街238號",
+      "lat": 22.62636235,
+      "lng": 120.28050471,
+      "phone": "07-5319796",
+      "ice_cream_type": "雙口味、特殊造型",
+      "ice_cream_tags": [
+        "twoice",
+        "famiice"
+      ]
+    },
+    {
+      "store_id": "023029",
+      "service_id": "60883",
+      "name": "全家高雄鹽埕埔店",
+      "city": "高雄市",
+      "district": "鹽埕區",
+      "postal_code": "803",
+      "road": "七賢三路",
+      "address": "高雄市鹽埕區七賢三路１６９號一樓",
+      "address_normalized": "高雄市鹽埕區七賢三路169號一樓",
+      "lat": 22.627471,
+      "lng": 120.282688,
+      "phone": "07-5319669",
+      "ice_cream_type": "雙口味、特殊造型",
+      "ice_cream_tags": [
+        "twoice",
+        "famiice"
+      ]
+    },
+    {
+      "store_id": "024156",
+      "service_id": "64156",
+      "name": "全家高雄港灣店",
+      "city": "高雄市",
+      "district": "鹽埕區",
+      "postal_code": "803",
+      "road": "五福四路",
+      "address": "高雄市鹽埕區五福四路３６、３８號",
+      "address_normalized": "高雄市鹽埕區五福四路36、38號",
+      "lat": 22.621528,
+      "lng": 120.288353,
+      "phone": "07-5214375",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "twoice"
+      ]
+    },
+    {
+      "store_id": "016611",
+      "service_id": "18800",
+      "name": "全家高雄明倫店",
+      "city": "高雄市",
+      "district": "鼓山區",
+      "postal_code": "804",
+      "road": "明倫路",
+      "address": "高雄市鼓山區明倫路１４８號１樓",
+      "address_normalized": "高雄市鼓山區明倫路148號1樓",
+      "lat": 22.66539,
+      "lng": 120.297874,
+      "phone": "07-5547219",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "twoice"
+      ]
+    },
+    {
+      "store_id": "018493",
+      "service_id": "53602",
+      "name": "全家高雄文信店",
+      "city": "高雄市",
+      "district": "鼓山區",
+      "postal_code": "804",
+      "road": "文信路",
+      "address": "高雄市鼓山區文信路１９３號１樓及２樓",
+      "address_normalized": "高雄市鼓山區文信路193號1樓及2樓",
+      "lat": 22.664415,
+      "lng": 120.302284,
+      "phone": "07-5533953",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "twoice"
+      ]
+    },
+    {
+      "store_id": "018598",
+      "service_id": "53795",
+      "name": "全家高雄鼓山店",
+      "city": "高雄市",
+      "district": "鼓山區",
+      "postal_code": "804",
+      "road": "鼓山二路",
+      "address": "高雄市鼓山區鼓山二路４３號壹樓",
+      "address_normalized": "高雄市鼓山區鼓山二路43號壹樓",
+      "lat": 22.632685,
+      "lng": 120.28236,
+      "phone": "07-5217383",
+      "ice_cream_type": "雙口味、特殊造型",
+      "ice_cream_tags": [
+        "twoice",
+        "famiice"
+      ]
+    },
+    {
+      "store_id": "019363",
+      "service_id": "58002",
+      "name": "全家高雄天誠店",
+      "city": "高雄市",
+      "district": "鼓山區",
+      "postal_code": "804",
+      "road": "裕誠路",
+      "address": "高雄市鼓山區裕誠路１９００號",
+      "address_normalized": "高雄市鼓山區裕誠路1900號",
+      "lat": 22.65989235,
+      "lng": 120.29403471,
+      "phone": "07-5529593",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "019462",
+      "service_id": "52135",
+      "name": "全家高雄美舞店",
+      "city": "高雄市",
+      "district": "鼓山區",
+      "postal_code": "804",
+      "road": "美術東五路",
+      "address": "高雄市鼓山區美術東五路１１８號",
+      "address_normalized": "高雄市鼓山區美術東五路118號",
+      "lat": 22.659175,
+      "lng": 120.291379,
+      "phone": "07-5224293",
+      "ice_cream_type": "有販售（官網未細分口味類型）",
+      "ice_cream_tags": [
+        "ice"
+      ]
+    },
+    {
+      "store_id": "020315",
+      "service_id": "60315",
+      "name": "全家高雄西子灣店",
+      "city": "高雄市",
+      "district": "鼓山區",
+      "postal_code": "804",
+      "road": "臨海二路",
+      "address": "高雄市鼓山區臨海二路６９號",
+      "address_normalized": "高雄市鼓山區臨海二路69號",
+      "lat": 22.623754,
+      "lng": 120.270491,
+      "phone": "07-5211727",
+      "ice_cream_type": "雙口味、特殊造型",
+      "ice_cream_tags": [
+        "twoice",
+        "famiice"
+      ]
+    },
+    {
+      "store_id": "021127",
+      "service_id": "60314",
+      "name": "全家高雄龍德店",
+      "city": "高雄市",
+      "district": "鼓山區",
+      "postal_code": "804",
+      "road": "龍德路",
+      "address": "高雄市鼓山區龍德路１０６巷３之１號",
+      "address_normalized": "高雄市鼓山區龍德路106巷3之1號",
+      "lat": 22.654416,
+      "lng": 120.300129,
+      "phone": "07-5520737",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "021151",
+      "service_id": "53043",
+      "name": "全家高雄華漾店",
+      "city": "高雄市",
+      "district": "鼓山區",
+      "postal_code": "804",
+      "road": "華泰路",
+      "address": "高雄市鼓山區華泰路１５２號",
+      "address_normalized": "高雄市鼓山區華泰路152號",
+      "lat": 22.668258,
+      "lng": 120.292134,
+      "phone": "07-5524308",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "021510",
+      "service_id": "61510",
+      "name": "全家高雄龍美店",
+      "city": "高雄市",
+      "district": "鼓山區",
+      "postal_code": "804",
+      "road": "美術館路",
+      "address": "高雄市鼓山區美術館路７３號１樓",
+      "address_normalized": "高雄市鼓山區美術館路73號1樓",
+      "lat": 22.65455235,
+      "lng": 120.29111471,
+      "phone": "07-5225725",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "025400",
+      "service_id": "58553",
+      "name": "全家高雄青海店",
+      "city": "高雄市",
+      "district": "鼓山區",
+      "postal_code": "804",
+      "road": "青海路",
+      "address": "高雄市鼓山區青海路２７７－１號",
+      "address_normalized": "高雄市鼓山區青海路277-1號",
+      "lat": 22.65127235,
+      "lng": 120.28518471,
+      "phone": "07-5227027",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "025437",
+      "service_id": "19462",
+      "name": "全家高雄南屏店",
+      "city": "高雄市",
+      "district": "鼓山區",
+      "postal_code": "804",
+      "road": "南屏路",
+      "address": "高雄市鼓山區南屏路５３６號",
+      "address_normalized": "高雄市鼓山區南屏路536號",
+      "lat": 22.664984,
+      "lng": 120.299903,
+      "phone": "07-5536031",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "ice",
+        "twoice"
+      ]
+    },
+    {
+      "store_id": "025460",
+      "service_id": "59697",
+      "name": "全家高雄新美店",
+      "city": "高雄市",
+      "district": "鼓山區",
+      "postal_code": "804",
+      "road": "美術南三路",
+      "address": "高雄市鼓山區美術南三路２０３號１樓",
+      "address_normalized": "高雄市鼓山區美術南三路203號1樓",
+      "lat": 22.652924,
+      "lng": 120.287619,
+      "phone": "07-5501877",
+      "ice_cream_type": "雙口味、特殊造型",
+      "ice_cream_tags": [
+        "twoice",
+        "famiice"
+      ]
+    },
+    {
+      "store_id": "025653",
+      "service_id": "56949",
+      "name": "全家高雄如逢店",
+      "city": "高雄市",
+      "district": "鼓山區",
+      "postal_code": "804",
+      "road": "逢甲路",
+      "address": "高雄市鼓山區逢甲路９８號",
+      "address_normalized": "高雄市鼓山區逢甲路98號",
+      "lat": 22.664329,
+      "lng": 120.282842,
+      "phone": "07-5887028",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "026057",
+      "service_id": "50367",
+      "name": "全家高雄美明店",
+      "city": "高雄市",
+      "district": "鼓山區",
+      "postal_code": "804",
+      "road": "美明路",
+      "address": "高雄市鼓山區美明路１０２號",
+      "address_normalized": "高雄市鼓山區美明路102號",
+      "lat": 22.66565235,
+      "lng": 120.28881471,
+      "phone": "07-5537553",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "ice",
+        "twoice"
+      ]
+    },
+    {
+      "store_id": "026267",
+      "service_id": "17255",
+      "name": "全家高雄國泰店",
+      "city": "高雄市",
+      "district": "鼓山區",
+      "postal_code": "804",
+      "road": "九如四路",
+      "address": "高雄市鼓山區九如四路６８７，６８９號",
+      "address_normalized": "高雄市鼓山區九如四路687，689號",
+      "lat": 22.650051,
+      "lng": 120.278824,
+      "phone": "07-5315985",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "020642",
+      "service_id": "57860",
+      "name": "全家旗津天后店",
+      "city": "高雄市",
+      "district": "旗津區",
+      "postal_code": "805",
+      "road": "廟前路",
+      "address": "高雄市旗津區廟前路２８號一樓",
+      "address_normalized": "高雄市旗津區廟前路28號一樓",
+      "lat": 22.611836,
+      "lng": 120.268062,
+      "phone": "07-5718997",
+      "ice_cream_type": "雙口味、特殊造型",
+      "ice_cream_tags": [
+        "twoice",
+        "famiice"
+      ]
+    },
+    {
+      "store_id": "017001",
+      "service_id": "57001",
+      "name": "全家高雄鄭和店",
+      "city": "高雄市",
+      "district": "前鎮區",
+      "postal_code": "806",
+      "road": "鄭和南路",
+      "address": "高雄市前鎮區鄭和南路４２０之１號",
+      "address_normalized": "高雄市前鎮區鄭和南路420之1號",
+      "lat": 22.606411,
+      "lng": 120.315087,
+      "phone": "07-5369556",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "017047",
+      "service_id": "57047",
+      "name": "全家高雄翠北店",
+      "city": "高雄市",
+      "district": "前鎮區",
+      "postal_code": "806",
+      "road": "翠亨北路",
+      "address": "高雄市前鎮區翠亨北路５６２號",
+      "address_normalized": "高雄市前鎮區翠亨北路562號",
+      "lat": 22.592264,
+      "lng": 120.312513,
+      "phone": "07-8416158",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "020719",
+      "service_id": "57240",
+      "name": "全家高雄瑞北店",
+      "city": "高雄市",
+      "district": "前鎮區",
+      "postal_code": "806",
+      "road": "瑞北路",
+      "address": "高雄市前鎮區瑞北路２１３號",
+      "address_normalized": "高雄市前鎮區瑞北路213號",
+      "lat": 22.608739,
+      "lng": 120.329248,
+      "phone": "07-7165125",
+      "ice_cream_type": "雙口味、特殊造型",
+      "ice_cream_tags": [
+        "twoice",
+        "famiice"
+      ]
+    },
+    {
+      "store_id": "021601",
+      "service_id": "50675",
+      "name": "全家高雄摩天店",
+      "city": "高雄市",
+      "district": "前鎮區",
+      "postal_code": "806",
+      "road": "新光路",
+      "address": "高雄市前鎮區新光路２１號",
+      "address_normalized": "高雄市前鎮區新光路21號",
+      "lat": 22.611448,
+      "lng": 120.304286,
+      "phone": "07-5370771",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "022560",
+      "service_id": "56373",
+      "name": "全家高雄德安店",
+      "city": "高雄市",
+      "district": "前鎮區",
+      "postal_code": "806",
+      "road": "德昌路",
+      "address": "高雄市前鎮區德昌路１４１號",
+      "address_normalized": "高雄市前鎮區德昌路141號",
+      "lat": 22.58298,
+      "lng": 120.317191,
+      "phone": "07-8318715",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "024679",
+      "service_id": "58837",
+      "name": "全家高雄廣三店",
+      "city": "高雄市",
+      "district": "前鎮區",
+      "postal_code": "806",
+      "road": "二聖一路",
+      "address": "高雄市前鎮區二聖一路２１８號",
+      "address_normalized": "高雄市前鎮區二聖一路218號",
+      "lat": 22.612701,
+      "lng": 120.321094,
+      "phone": "07-7219569",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "025087",
+      "service_id": "17044",
+      "name": "全家高雄瑞和店",
+      "city": "高雄市",
+      "district": "前鎮區",
+      "postal_code": "806",
+      "road": "瑞和街",
+      "address": "高雄市前鎮區瑞和街１７３號",
+      "address_normalized": "高雄市前鎮區瑞和街173號",
+      "lat": 22.606091,
+      "lng": 120.328114,
+      "phone": "07-7252435",
+      "ice_cream_type": "有販售（官網未細分口味類型）",
+      "ice_cream_tags": [
+        "ice"
+      ]
+    },
+    {
+      "store_id": "025131",
+      "service_id": "64007",
+      "name": "全家高雄公正店",
+      "city": "高雄市",
+      "district": "前鎮區",
+      "postal_code": "806",
+      "road": "公正路",
+      "address": "高雄市前鎮區公正路１４３號",
+      "address_normalized": "高雄市前鎮區公正路143號",
+      "lat": 22.604785,
+      "lng": 120.33078,
+      "phone": "07-7224603",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "ice",
+        "twoice"
+      ]
+    },
+    {
+      "store_id": "025541",
+      "service_id": "57958",
+      "name": "全家高雄南衙店",
+      "city": "高雄市",
+      "district": "前鎮區",
+      "postal_code": "806",
+      "road": "草衙二路",
+      "address": "高雄市前鎮區草衙二路３３７號",
+      "address_normalized": "高雄市前鎮區草衙二路337號",
+      "lat": 22.57744,
+      "lng": 120.323245,
+      "phone": "07-8411258",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "025555",
+      "service_id": "52496",
+      "name": "全家高雄明鳳店",
+      "city": "高雄市",
+      "district": "前鎮區",
+      "postal_code": "806",
+      "road": "明鳳三路",
+      "address": "高雄市前鎮區明鳳三路６５號",
+      "address_normalized": "高雄市前鎮區明鳳三路65號",
+      "lat": 22.58588235,
+      "lng": 120.33672471,
+      "phone": "07-7935480",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "025928",
+      "service_id": "64251",
+      "name": "全家高雄領航店",
+      "city": "高雄市",
+      "district": "前鎮區",
+      "postal_code": "806",
+      "road": "林森四路",
+      "address": "高雄市前鎮區林森四路２５７號",
+      "address_normalized": "高雄市前鎮區林森四路257號",
+      "lat": 22.610352,
+      "lng": 120.305256,
+      "phone": "07-5369081",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "ice",
+        "twoice"
+      ]
+    },
+    {
+      "store_id": "026174",
+      "service_id": "61073",
+      "name": "全家高雄廣林店",
+      "city": "高雄市",
+      "district": "前鎮區",
+      "postal_code": "806",
+      "road": "林森三路",
+      "address": "高雄市前鎮區林森三路１７２號一樓",
+      "address_normalized": "高雄市前鎮區林森三路172號一樓",
+      "lat": 22.614307,
+      "lng": 120.309004,
+      "phone": "07-3341258",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "ice",
+        "twoice"
+      ]
+    },
+    {
+      "store_id": "026490",
+      "service_id": "14303",
+      "name": "全家高雄華江店",
+      "city": "高雄市",
+      "district": "前鎮區",
+      "postal_code": "806",
+      "road": "長江街",
+      "address": "高雄市前鎮區長江街７０號一樓",
+      "address_normalized": "高雄市前鎮區長江街70號一樓",
+      "lat": 22.610262,
+      "lng": 120.315277,
+      "phone": "07-3359512",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "017048",
+      "service_id": "17010",
+      "name": "全家高雄力行店",
+      "city": "高雄市",
+      "district": "三民區",
+      "postal_code": "807",
+      "road": "力行路",
+      "address": "高雄市三民區力行路１５４號",
+      "address_normalized": "高雄市三民區力行路154號",
+      "lat": 22.638447,
+      "lng": 120.287398,
+      "phone": "07-3161730",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "017419",
+      "service_id": "17053",
+      "name": "全家高雄陽明店",
+      "city": "高雄市",
+      "district": "三民區",
+      "postal_code": "807",
+      "road": "陽明路",
+      "address": "高雄市三民區陽明路１９６號",
+      "address_normalized": "高雄市三民區陽明路196號",
+      "lat": 22.642293,
+      "lng": 120.342275,
+      "phone": "07-3875240",
+      "ice_cream_type": "雙口味、特殊造型",
+      "ice_cream_tags": [
+        "twoice",
+        "famiice"
+      ]
+    },
+    {
+      "store_id": "018491",
+      "service_id": "18068",
+      "name": "全家高雄義明店",
+      "city": "高雄市",
+      "district": "三民區",
+      "postal_code": "807",
+      "road": "義明街",
+      "address": "高雄市三民區寶國里義明街１號３號１樓",
+      "address_normalized": "高雄市三民區寶國里義明街1號3號1樓",
+      "lat": 22.641907,
+      "lng": 120.339954,
+      "phone": "07-3854002",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "ice",
+        "twoice"
+      ]
+    },
+    {
+      "store_id": "019459",
+      "service_id": "54090",
+      "name": "全家高雄建工店",
+      "city": "高雄市",
+      "district": "三民區",
+      "postal_code": "807",
+      "road": "建元路",
+      "address": "高雄市三民區建元路１１號１樓",
+      "address_normalized": "高雄市三民區建元路11號1樓",
+      "lat": 22.647392,
+      "lng": 120.317882,
+      "phone": "07-3924464",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "020490",
+      "service_id": "18186",
+      "name": "全家高雄覺禮店",
+      "city": "高雄市",
+      "district": "三民區",
+      "postal_code": "807",
+      "road": "覺民路",
+      "address": "高雄市三民區覺民路３８號",
+      "address_normalized": "高雄市三民區覺民路38號",
+      "lat": 22.639032,
+      "lng": 120.34359,
+      "phone": "07-3947337",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "021396",
+      "service_id": "61396",
+      "name": "全家高雄昌美店",
+      "city": "高雄市",
+      "district": "三民區",
+      "postal_code": "807",
+      "road": "大昌一路",
+      "address": "高雄市三民區大昌一路２９９號一、二樓",
+      "address_normalized": "高雄市三民區大昌一路299號一、二樓",
+      "lat": 22.65748235,
+      "lng": 120.32015471,
+      "phone": "07-3927297",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "021661",
+      "service_id": "17830",
+      "name": "全家高雄褒忠店",
+      "city": "高雄市",
+      "district": "三民區",
+      "postal_code": "807",
+      "road": "大昌二路",
+      "address": "高雄市三民區大昌二路１１９之２號１樓",
+      "address_normalized": "高雄市三民區大昌二路119之2號1樓",
+      "lat": 22.642343,
+      "lng": 120.331846,
+      "phone": "07-3954767",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "twoice"
+      ]
+    },
+    {
+      "store_id": "022782",
+      "service_id": "62782",
+      "name": "全家高雄學友店",
+      "city": "高雄市",
+      "district": "三民區",
+      "postal_code": "807",
+      "road": "建國三路",
+      "address": "高雄市三民區建國三路１１５號",
+      "address_normalized": "高雄市三民區建國三路115號",
+      "lat": 22.63762235,
+      "lng": 120.29943471,
+      "phone": "07-2856640",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "022885",
+      "service_id": "51733",
+      "name": "全家高雄凱歌店",
+      "city": "高雄市",
+      "district": "三民區",
+      "postal_code": "807",
+      "road": "凱歌路",
+      "address": "高雄市三民區凱歌路８７號",
+      "address_normalized": "高雄市三民區凱歌路87號",
+      "lat": 22.636483,
+      "lng": 120.317877,
+      "phone": "07-2255938",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "twoice"
+      ]
+    },
+    {
+      "store_id": "023166",
+      "service_id": "52949",
+      "name": "全家高雄建德店",
+      "city": "高雄市",
+      "district": "三民區",
+      "postal_code": "807",
+      "road": "建興路",
+      "address": "高雄市三民區建興路１５１號",
+      "address_normalized": "高雄市三民區建興路151號",
+      "lat": 22.643053,
+      "lng": 120.327205,
+      "phone": "07-3854179",
+      "ice_cream_type": "雙口味、特殊造型",
+      "ice_cream_tags": [
+        "twoice",
+        "famiice"
+      ]
+    },
+    {
+      "store_id": "024299",
+      "service_id": "17972",
+      "name": "全家高雄延慶店",
+      "city": "高雄市",
+      "district": "三民區",
+      "postal_code": "807",
+      "road": "延慶街",
+      "address": "高雄市三民區第二安發里延慶街１１３號一樓",
+      "address_normalized": "高雄市三民區第二安發里延慶街113號一樓",
+      "lat": 22.642451,
+      "lng": 120.318019,
+      "phone": "07-3890250",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "024300",
+      "service_id": "17376",
+      "name": "全家高雄安和店",
+      "city": "高雄市",
+      "district": "三民區",
+      "postal_code": "807",
+      "road": "北平一街",
+      "address": "高雄市三民區北平一街１５３號，１５５號，１５７號",
+      "address_normalized": "高雄市三民區北平一街153號，155號，157號",
+      "lat": 22.649945,
+      "lng": 120.304623,
+      "phone": "07-3226098",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "twoice"
+      ]
+    },
+    {
+      "store_id": "024468",
+      "service_id": "53545",
+      "name": "全家高雄重慶店",
+      "city": "高雄市",
+      "district": "三民區",
+      "postal_code": "807",
+      "road": "重慶街",
+      "address": "高雄市三民區重慶街２６９號",
+      "address_normalized": "高雄市三民區重慶街269號",
+      "lat": 22.648843,
+      "lng": 120.302374,
+      "phone": "07-3229637",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "024469",
+      "service_id": "58699",
+      "name": "全家高雄車頭店",
+      "city": "高雄市",
+      "district": "三民區",
+      "postal_code": "807",
+      "road": "建國二路",
+      "address": "高雄市三民區建國二路３１８號Ｂ１西側",
+      "address_normalized": "高雄市三民區建國二路318號B1西側",
+      "lat": 22.639143,
+      "lng": 120.302837,
+      "phone": "07-2363696",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "twoice"
+      ]
+    },
+    {
+      "store_id": "024470",
+      "service_id": "62486",
+      "name": "全家高雄大園店",
+      "city": "高雄市",
+      "district": "三民區",
+      "postal_code": "807",
+      "road": "大昌一路",
+      "address": "高雄市三民區大昌一路１８６號",
+      "address_normalized": "高雄市三民區大昌一路186號",
+      "lat": 22.65487235,
+      "lng": 120.32484471,
+      "phone": "07-3833797",
+      "ice_cream_type": "雙口味、特殊造型",
+      "ice_cream_tags": [
+        "twoice",
+        "famiice"
+      ]
+    },
+    {
+      "store_id": "024471",
+      "service_id": "62978",
+      "name": "全家高雄三塊厝店",
+      "city": "高雄市",
+      "district": "三民區",
+      "postal_code": "807",
+      "road": "熱河二街",
+      "address": "高雄市三民區熱河二街１５８號",
+      "address_normalized": "高雄市三民區熱河二街158號",
+      "lat": 22.644531,
+      "lng": 120.298363,
+      "phone": "07-3231562",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "024839",
+      "service_id": "17651",
+      "name": "全家高雄大興店",
+      "city": "高雄市",
+      "district": "三民區",
+      "postal_code": "807",
+      "road": "大裕路",
+      "address": "高雄市三民區大裕路３８號",
+      "address_normalized": "高雄市三民區大裕路38號",
+      "lat": 22.65415,
+      "lng": 120.328823,
+      "phone": "07-3955446",
+      "ice_cream_type": "雙口味、特殊造型",
+      "ice_cream_tags": [
+        "twoice",
+        "famiice"
+      ]
+    },
+    {
+      "store_id": "024976",
+      "service_id": "56471",
+      "name": "全家高雄新裕店",
+      "city": "高雄市",
+      "district": "三民區",
+      "postal_code": "807",
+      "road": "大裕路",
+      "address": "高雄市三民區大裕路２５９號",
+      "address_normalized": "高雄市三民區大裕路259號",
+      "lat": 22.659192,
+      "lng": 120.328564,
+      "phone": "07-3926084",
+      "ice_cream_type": "雙口味、特殊造型",
+      "ice_cream_tags": [
+        "twoice",
+        "famiice"
+      ]
+    },
+    {
+      "store_id": "025029",
+      "service_id": "17088",
+      "name": "全家高雄鼎貴店",
+      "city": "高雄市",
+      "district": "三民區",
+      "postal_code": "807",
+      "road": "鼎貴路",
+      "address": "高雄市三民區鼎盛里鼎貴路２０８號１樓",
+      "address_normalized": "高雄市三民區鼎盛里鼎貴路208號1樓",
+      "lat": 22.674676,
+      "lng": 120.322193,
+      "phone": "07-3475162",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "025229",
+      "service_id": "54009",
+      "name": "全家高雄興融店",
+      "city": "高雄市",
+      "district": "三民區",
+      "postal_code": "807",
+      "road": "黃興路",
+      "address": "高雄市三民區黃興路１６８號１樓",
+      "address_normalized": "高雄市三民區黃興路168號1樓",
+      "lat": 22.647133,
+      "lng": 120.340696,
+      "phone": "07-3811409",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "025346",
+      "service_id": "56602",
+      "name": "全家高雄如順店",
+      "city": "高雄市",
+      "district": "三民區",
+      "postal_code": "807",
+      "road": "九如一路",
+      "address": "高雄市三民區九如一路５３０號",
+      "address_normalized": "高雄市三民區九如一路530號",
+      "lat": 22.639414,
+      "lng": 120.326827,
+      "phone": "07-3807586",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "ice",
+        "twoice"
+      ]
+    },
+    {
+      "store_id": "026075",
+      "service_id": "52950",
+      "name": "全家高雄壽昌店",
+      "city": "高雄市",
+      "district": "三民區",
+      "postal_code": "807",
+      "road": "壽昌路",
+      "address": "高雄市三民區壽昌路９３號１樓",
+      "address_normalized": "高雄市三民區壽昌路93號1樓",
+      "lat": 22.642782,
+      "lng": 120.333546,
+      "phone": "07-3854009",
+      "ice_cream_type": "雙口味、特殊造型",
+      "ice_cream_tags": [
+        "twoice",
+        "famiice"
+      ]
+    },
+    {
+      "store_id": "026087",
+      "service_id": "65449",
+      "name": "全家高雄正好店",
+      "city": "高雄市",
+      "district": "三民區",
+      "postal_code": "807",
+      "road": "正忠路",
+      "address": "高雄市三民區正忠路３５５號",
+      "address_normalized": "高雄市三民區正忠路355號",
+      "lat": 22.648022,
+      "lng": 120.329961,
+      "phone": "07-3925611",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "026140",
+      "service_id": "17780",
+      "name": "全家高雄鼎華店",
+      "city": "高雄市",
+      "district": "三民區",
+      "postal_code": "807",
+      "road": "鼎山街",
+      "address": "高雄市三民區灣復里鼎山街５９２號一樓",
+      "address_normalized": "高雄市三民區灣復里鼎山街592號一樓",
+      "lat": 22.651019,
+      "lng": 120.316973,
+      "phone": "07-3945405",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "016725",
+      "service_id": "56725",
+      "name": "全家高雄新創店",
+      "city": "高雄市",
+      "district": "楠梓區",
+      "postal_code": "811",
+      "road": "創新路",
+      "address": "高雄市楠梓區創新路８６號",
+      "address_normalized": "高雄市楠梓區創新路86號",
+      "lat": 22.740364,
+      "lng": 120.32473,
+      "phone": "07-3539693",
+      "ice_cream_type": "有販售（官網未細分口味類型）",
+      "ice_cream_tags": [
+        "ice"
+      ]
+    },
+    {
+      "store_id": "017231",
+      "service_id": "52105",
+      "name": "全家高雄民昌店",
+      "city": "高雄市",
+      "district": "楠梓區",
+      "postal_code": "811",
+      "road": "德民路",
+      "address": "高雄市楠梓區德民路９８９之２號一樓",
+      "address_normalized": "高雄市楠梓區德民路989之2號一樓",
+      "lat": 22.719714,
+      "lng": 120.28758,
+      "phone": "07-3635456",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "020091",
+      "service_id": "60091",
+      "name": "全家高雄朝明店",
+      "city": "高雄市",
+      "district": "楠梓區",
+      "postal_code": "811",
+      "road": "朝明路",
+      "address": "高雄市楠梓區朝明路１０６－１號１樓",
+      "address_normalized": "高雄市楠梓區朝明路106-1號1樓",
+      "lat": 22.72406235,
+      "lng": 120.32786471,
+      "phone": "07-3537537",
+      "ice_cream_type": "有販售（官網未細分口味類型）",
+      "ice_cream_tags": [
+        "ice"
+      ]
+    },
+    {
+      "store_id": "020735",
+      "service_id": "17095",
+      "name": "全家高雄興楠店",
+      "city": "高雄市",
+      "district": "楠梓區",
+      "postal_code": "811",
+      "road": "興楠路",
+      "address": "高雄市楠梓區興楠路３５４號１樓",
+      "address_normalized": "高雄市楠梓區興楠路354號1樓",
+      "lat": 22.729209,
+      "lng": 120.33144,
+      "phone": "07-3541426",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "020785",
+      "service_id": "57658",
+      "name": "全家高雄後新店",
+      "city": "高雄市",
+      "district": "楠梓區",
+      "postal_code": "811",
+      "road": "後昌新路",
+      "address": "高雄市楠梓區後昌新路１－１號",
+      "address_normalized": "高雄市楠梓區後昌新路1-1號",
+      "lat": 22.71812235,
+      "lng": 120.29183471,
+      "phone": "07-3645759",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "twoice"
+      ]
+    },
+    {
+      "store_id": "020882",
+      "service_id": "60882",
+      "name": "全家高雄藍田店",
+      "city": "高雄市",
+      "district": "楠梓區",
+      "postal_code": "811",
+      "road": "高雄大學路",
+      "address": "高雄市楠梓區高雄大學路３７５號",
+      "address_normalized": "高雄市楠梓區高雄大學路375號",
+      "lat": 22.72859235,
+      "lng": 120.28423471,
+      "phone": "07-3658958",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "021959",
+      "service_id": "18013",
+      "name": "全家高雄惠豐店",
+      "city": "高雄市",
+      "district": "楠梓區",
+      "postal_code": "811",
+      "road": "惠豐街",
+      "address": "高雄市楠梓區惠豐里惠豐街１６６號１６８號一樓",
+      "address_normalized": "高雄市楠梓區惠豐里惠豐街166號168號一樓",
+      "lat": 22.728657,
+      "lng": 120.318521,
+      "phone": "07-3657425",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "022296",
+      "service_id": "18503",
+      "name": "全家高雄德中店",
+      "city": "高雄市",
+      "district": "楠梓區",
+      "postal_code": "811",
+      "road": "德中路",
+      "address": "高雄市楠梓區德中路１１０號",
+      "address_normalized": "高雄市楠梓區德中路110號",
+      "lat": 22.72359235,
+      "lng": 120.27718471,
+      "phone": "07-5911758",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "022605",
+      "service_id": "17493",
+      "name": "全家高雄東賢店",
+      "city": "高雄市",
+      "district": "楠梓區",
+      "postal_code": "811",
+      "road": "德賢路",
+      "address": "高雄市楠梓區德賢路３８２、３８４號",
+      "address_normalized": "高雄市楠梓區德賢路382、384號",
+      "lat": 22.726374,
+      "lng": 120.30375,
+      "phone": "07-3606800",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "023160",
+      "service_id": "62696",
+      "name": "全家高雄惠正店",
+      "city": "高雄市",
+      "district": "楠梓區",
+      "postal_code": "811",
+      "road": "惠正街",
+      "address": "高雄市楠梓區惠正街１４５號",
+      "address_normalized": "高雄市楠梓區惠正街145號",
+      "lat": 22.732701839969366,
+      "lng": 120.32407610548785,
+      "phone": "07-3644225",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "023386",
+      "service_id": "63386",
+      "name": "全家高雄水漾店",
+      "city": "高雄市",
+      "district": "楠梓區",
+      "postal_code": "811",
+      "road": "翠屏路",
+      "address": "高雄市楠梓區翠屏路１２５號",
+      "address_normalized": "高雄市楠梓區翠屏路125號",
+      "lat": 22.727591213356376,
+      "lng": 120.2986210036354,
+      "phone": "07-3646408",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "023598",
+      "service_id": "63598",
+      "name": "全家高雄楠梓漢店",
+      "city": "高雄市",
+      "district": "楠梓區",
+      "postal_code": "811",
+      "road": "大學南路",
+      "address": "高雄市楠梓區大學南路２１８號１樓",
+      "address_normalized": "高雄市楠梓區大學南路218號1樓",
+      "lat": 22.73228627129636,
+      "lng": 120.29263746130755,
+      "phone": "07-3645842",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "023630",
+      "service_id": "58125",
+      "name": "全家高雄大西店",
+      "city": "高雄市",
+      "district": "楠梓區",
+      "postal_code": "811",
+      "road": "大學南路",
+      "address": "高雄市楠梓區大學南路１１８６號１樓",
+      "address_normalized": "高雄市楠梓區大學南路1186號1樓",
+      "lat": 22.72969235,
+      "lng": 120.27785471,
+      "phone": "07-3650776",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "twoice"
+      ]
+    },
+    {
+      "store_id": "023661",
+      "service_id": "50258",
+      "name": "全家高雄清豐店",
+      "city": "高雄市",
+      "district": "楠梓區",
+      "postal_code": "811",
+      "road": "土庫路",
+      "address": "高雄市楠梓區土庫路６１號一樓",
+      "address_normalized": "高雄市楠梓區土庫路61號一樓",
+      "lat": 22.737695,
+      "lng": 120.331131,
+      "phone": "07-3530309",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "024578",
+      "service_id": "56258",
+      "name": "全家高雄土庫店",
+      "city": "高雄市",
+      "district": "楠梓區",
+      "postal_code": "811",
+      "road": "土庫二路",
+      "address": "高雄市楠梓區土庫二路１５２號一樓、二樓",
+      "address_normalized": "高雄市楠梓區土庫二路152號一樓、二樓",
+      "lat": 22.73867235,
+      "lng": 120.32639471,
+      "phone": "07-3537481",
+      "ice_cream_type": "有販售（官網未細分口味類型）",
+      "ice_cream_tags": [
+        "ice"
+      ]
+    },
+    {
+      "store_id": "025030",
+      "service_id": "18531",
+      "name": "全家高雄右昌店",
+      "city": "高雄市",
+      "district": "楠梓區",
+      "postal_code": "811",
+      "road": "右昌街",
+      "address": "高雄市楠梓區右昌街２２１號",
+      "address_normalized": "高雄市楠梓區右昌街221號",
+      "lat": 22.712162,
+      "lng": 120.289139,
+      "phone": "07-3609679",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "twoice"
+      ]
+    },
+    {
+      "store_id": "025429",
+      "service_id": "65429",
+      "name": "全家高雄瑞昌店",
+      "city": "高雄市",
+      "district": "楠梓區",
+      "postal_code": "811",
+      "road": "加昌路",
+      "address": "高雄市楠梓區加昌路２７６號",
+      "address_normalized": "高雄市楠梓區加昌路276號",
+      "lat": 22.721061,
+      "lng": 120.312726,
+      "phone": "07-3642349",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "025548",
+      "service_id": "62333",
+      "name": "全家高雄樂高店",
+      "city": "高雄市",
+      "district": "楠梓區",
+      "postal_code": "811",
+      "road": "大學東路",
+      "address": "高雄市楠梓區大學東路１７１號",
+      "address_normalized": "高雄市楠梓區大學東路171號",
+      "lat": 22.728884,
+      "lng": 120.289979,
+      "phone": "07-3649853",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "025613",
+      "service_id": "58371",
+      "name": "全家高雄創金店",
+      "city": "高雄市",
+      "district": "楠梓區",
+      "postal_code": "811",
+      "road": "創新路",
+      "address": "高雄市楠梓區創新路８９０之１號",
+      "address_normalized": "高雄市楠梓區創新路890之1號",
+      "lat": 22.750108,
+      "lng": 120.331724,
+      "phone": "07-3533658",
+      "ice_cream_type": "雙口味、特殊造型",
+      "ice_cream_tags": [
+        "twoice",
+        "famiice"
+      ]
+    },
+    {
+      "store_id": "026068",
+      "service_id": "66068",
+      "name": "全家高雄援中港店",
+      "city": "高雄市",
+      "district": "楠梓區",
+      "postal_code": "811",
+      "road": "大學南路",
+      "address": "高雄市楠梓區大學南路１１８１號",
+      "address_normalized": "高雄市楠梓區大學南路1181號",
+      "lat": 22.72819812,
+      "lng": 120.27606522,
+      "phone": "07-3644156",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "017550",
+      "service_id": "50289",
+      "name": "全家高雄民益店",
+      "city": "高雄市",
+      "district": "小港區",
+      "postal_code": "812",
+      "road": "二苓路",
+      "address": "高雄市小港區二苓路２４６號",
+      "address_normalized": "高雄市小港區二苓路246號",
+      "lat": 22.56553235,
+      "lng": 120.34775471,
+      "phone": "07-8016432",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "ice",
+        "twoice"
+      ]
+    },
+    {
+      "store_id": "017590",
+      "service_id": "57590",
+      "name": "全家高雄山明店",
+      "city": "高雄市",
+      "district": "小港區",
+      "postal_code": "812",
+      "road": "松和路",
+      "address": "高雄市小港區松和路２號",
+      "address_normalized": "高雄市小港區松和路2號",
+      "lat": 22.566751,
+      "lng": 120.373054,
+      "phone": "07-8062353",
+      "ice_cream_type": "有販售（官網未細分口味類型）",
+      "ice_cream_tags": [
+        "ice"
+      ]
+    },
+    {
+      "store_id": "021310",
+      "service_id": "61310",
+      "name": "全家高雄敬業店",
+      "city": "高雄市",
+      "district": "小港區",
+      "postal_code": "812",
+      "road": "華山路",
+      "address": "高雄市小港區華山路６３號",
+      "address_normalized": "高雄市小港區華山路63號",
+      "lat": 22.56466235,
+      "lng": 120.36897471,
+      "phone": "07-8069568",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "ice",
+        "twoice"
+      ]
+    },
+    {
+      "store_id": "021701",
+      "service_id": "50366",
+      "name": "全家高雄宏光店",
+      "city": "高雄市",
+      "district": "小港區",
+      "postal_code": "812",
+      "road": "漢民路",
+      "address": "高雄市小港區漢民路７８６號",
+      "address_normalized": "高雄市小港區漢民路786號",
+      "lat": 22.56816235,
+      "lng": 120.36379471,
+      "phone": "07-8067310",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "023158",
+      "service_id": "57589",
+      "name": "全家高雄大坪頂店",
+      "city": "高雄市",
+      "district": "小港區",
+      "postal_code": "812",
+      "road": "高坪二十二路",
+      "address": "高雄市小港區高坪二十二路４７１號一樓",
+      "address_normalized": "高雄市小港區高坪二十二路471號一樓",
+      "lat": 22.556231,
+      "lng": 120.381676,
+      "phone": "07-8912787",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "023377",
+      "service_id": "55459",
+      "name": "全家高雄大林蒲店",
+      "city": "高雄市",
+      "district": "小港區",
+      "postal_code": "812",
+      "road": "鳳林路",
+      "address": "高雄市小港區鳳林路９９號一樓",
+      "address_normalized": "高雄市小港區鳳林路99號一樓",
+      "lat": 22.526444,
+      "lng": 120.346239,
+      "phone": "07-8715898",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "twoice"
+      ]
+    },
+    {
+      "store_id": "024473",
+      "service_id": "52871",
+      "name": "全家高雄康莊店",
+      "city": "高雄市",
+      "district": "小港區",
+      "postal_code": "812",
+      "road": "康莊路",
+      "address": "高雄市小港區康莊路１８３號",
+      "address_normalized": "高雄市小港區康莊路183號",
+      "lat": 22.568512,
+      "lng": 120.352128,
+      "phone": "07-8070804",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "twoice"
+      ]
+    },
+    {
+      "store_id": "025824",
+      "service_id": "55460",
+      "name": "全家高雄桂陽店",
+      "city": "高雄市",
+      "district": "小港區",
+      "postal_code": "812",
+      "road": "桂陽路",
+      "address": "高雄市小港區桂陽路２１０號",
+      "address_normalized": "高雄市小港區桂陽路210號",
+      "lat": 22.582157,
+      "lng": 120.354867,
+      "phone": "07-7934389",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "015707",
+      "service_id": "55707",
+      "name": "全家高雄蓮潭店",
+      "city": "高雄市",
+      "district": "左營區",
+      "postal_code": "813",
+      "road": "孔營路",
+      "address": "高雄市左營區孔營路２５號",
+      "address_normalized": "高雄市左營區孔營路25號",
+      "lat": 22.688307,
+      "lng": 120.296903,
+      "phone": "07-5852747",
+      "ice_cream_type": "雙口味、特殊造型",
+      "ice_cream_tags": [
+        "twoice",
+        "famiice"
+      ]
+    },
+    {
+      "store_id": "016982",
+      "service_id": "51477",
+      "name": "全家高雄立信店",
+      "city": "高雄市",
+      "district": "左營區",
+      "postal_code": "813",
+      "road": "立信路",
+      "address": "高雄市左營區立信路２０９號",
+      "address_normalized": "高雄市左營區立信路209號",
+      "lat": 22.66689,
+      "lng": 120.304085,
+      "phone": "07-5565617",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "017185",
+      "service_id": "19859",
+      "name": "全家高雄光興店",
+      "city": "高雄市",
+      "district": "左營區",
+      "postal_code": "813",
+      "road": "光興街",
+      "address": "高雄市左營區光興街６０號",
+      "address_normalized": "高雄市左營區光興街60號",
+      "lat": 22.660303,
+      "lng": 120.310304,
+      "phone": "07-5565991",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "ice",
+        "twoice"
+      ]
+    },
+    {
+      "store_id": "018270",
+      "service_id": "58270",
+      "name": "全家高雄文川店",
+      "city": "高雄市",
+      "district": "左營區",
+      "postal_code": "813",
+      "road": "曾子路",
+      "address": "高雄市左營區曾子路３００號（配送用）",
+      "address_normalized": "高雄市左營區曾子路300號（配送用）",
+      "lat": 22.679709,
+      "lng": 120.307235,
+      "phone": "07-3502659",
+      "ice_cream_type": "雙口味、特殊造型",
+      "ice_cream_tags": [
+        "twoice",
+        "famiice"
+      ]
+    },
+    {
+      "store_id": "021379",
+      "service_id": "50912",
+      "name": "全家高雄華珍店",
+      "city": "高雄市",
+      "district": "左營區",
+      "postal_code": "813",
+      "road": "新莊一路",
+      "address": "高雄市左營區新莊一路１４３號",
+      "address_normalized": "高雄市左營區新莊一路143號",
+      "lat": 22.673103,
+      "lng": 120.297971,
+      "phone": "07-3412687",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "021728",
+      "service_id": "59252",
+      "name": "全家高雄富裕店",
+      "city": "高雄市",
+      "district": "左營區",
+      "postal_code": "813",
+      "road": "富國路",
+      "address": "高雄市左營區富國路４２０號",
+      "address_normalized": "高雄市左營區富國路420號",
+      "lat": 22.66591235,
+      "lng": 120.30734471,
+      "phone": "07-5509859",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "twoice"
+      ]
+    },
+    {
+      "store_id": "022298",
+      "service_id": "51688",
+      "name": "全家高雄孟文店",
+      "city": "高雄市",
+      "district": "左營區",
+      "postal_code": "813",
+      "road": "孟子路",
+      "address": "高雄市左營區孟子路３６５號一樓",
+      "address_normalized": "高雄市左營區孟子路365號一樓",
+      "lat": 22.674971,
+      "lng": 120.308905,
+      "phone": "07-3453208",
+      "ice_cream_type": "雙口味、特殊造型",
+      "ice_cream_tags": [
+        "twoice",
+        "famiice"
+      ]
+    },
+    {
+      "store_id": "022702",
+      "service_id": "18390",
+      "name": "全家高雄重愛店",
+      "city": "高雄市",
+      "district": "左營區",
+      "postal_code": "813",
+      "road": "重愛路",
+      "address": "高雄市左營區重愛路２０８號",
+      "address_normalized": "高雄市左營區重愛路208號",
+      "lat": 22.68548,
+      "lng": 120.315791,
+      "phone": "07-3462436",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "023476",
+      "service_id": "58762",
+      "name": "全家高雄市集店",
+      "city": "高雄市",
+      "district": "左營區",
+      "postal_code": "813",
+      "road": "高鐵路",
+      "address": "高雄市左營區高鐵路１１５號",
+      "address_normalized": "高雄市左營區高鐵路115號",
+      "lat": 22.68747235,
+      "lng": 120.30920471,
+      "phone": "07-3506156",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "024001",
+      "service_id": "17943",
+      "name": "全家高雄富國店",
+      "city": "高雄市",
+      "district": "左營區",
+      "postal_code": "813",
+      "road": "富國路",
+      "address": "高雄市左營區新上里富國路４８號一樓",
+      "address_normalized": "高雄市左營區新上里富國路48號一樓",
+      "lat": 22.65810235,
+      "lng": 120.30671471,
+      "phone": "07-5590732",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "twoice"
+      ]
+    },
+    {
+      "store_id": "024023",
+      "service_id": "53116",
+      "name": "全家高雄曾德店",
+      "city": "高雄市",
+      "district": "左營區",
+      "postal_code": "813",
+      "road": "曾子路",
+      "address": "高雄市左營區曾子路５０１號１樓",
+      "address_normalized": "高雄市左營區曾子路501號1樓",
+      "lat": 22.681921,
+      "lng": 120.304013,
+      "phone": "07-3503824",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "025255",
+      "service_id": "54861",
+      "name": "全家高雄福榮店",
+      "city": "高雄市",
+      "district": "左營區",
+      "postal_code": "813",
+      "road": "榮總路",
+      "address": "高雄市左營區榮總路２２５號",
+      "address_normalized": "高雄市左營區榮總路225號",
+      "lat": 22.683373,
+      "lng": 120.32156,
+      "phone": "07-3508483",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "025442",
+      "service_id": "60648",
+      "name": "全家高雄光昌店",
+      "city": "高雄市",
+      "district": "左營區",
+      "postal_code": "813",
+      "road": "後昌路",
+      "address": "高雄市左營區後昌路６６９號一樓及貳樓",
+      "address_normalized": "高雄市左營區後昌路669號一樓及貳樓",
+      "lat": 22.70841,
+      "lng": 120.297842,
+      "phone": "07-3655968",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "025457",
+      "service_id": "64092",
+      "name": "全家高雄致勝店",
+      "city": "高雄市",
+      "district": "左營區",
+      "postal_code": "813",
+      "road": "先勝路",
+      "address": "高雄市左營區先勝路２５號",
+      "address_normalized": "高雄市左營區先勝路25號",
+      "lat": 22.678483,
+      "lng": 120.280938,
+      "phone": "07-5884022",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "025862",
+      "service_id": "51712",
+      "name": "全家高雄新勝店",
+      "city": "高雄市",
+      "district": "左營區",
+      "postal_code": "813",
+      "road": "南屏路",
+      "address": "高雄市左營區南屏路３１３號",
+      "address_normalized": "高雄市左營區南屏路313號",
+      "lat": 22.668216,
+      "lng": 120.299675,
+      "phone": "07-5226814",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "025972",
+      "service_id": "59027",
+      "name": "全家高雄紅樓店",
+      "city": "高雄市",
+      "district": "左營區",
+      "postal_code": "813",
+      "road": "榮總路",
+      "address": "高雄市左營區榮總路５２２巷１９號一樓（配送用）",
+      "address_normalized": "高雄市左營區榮總路522巷19號一樓（配送用）",
+      "lat": 22.687682,
+      "lng": 120.322997,
+      "phone": "07-3494269",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "026421",
+      "service_id": "58702",
+      "name": "全家高雄重和店",
+      "city": "高雄市",
+      "district": "左營區",
+      "postal_code": "813",
+      "road": "重和路",
+      "address": "高雄市左營區重和路１９１號",
+      "address_normalized": "高雄市左營區重和路191號",
+      "lat": 22.686286,
+      "lng": 120.310587,
+      "phone": "07-3502958",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "023449",
+      "service_id": "63449",
+      "name": "全家仁武永樂店",
+      "city": "高雄市",
+      "district": "仁武區",
+      "postal_code": "814",
+      "road": "永仁街",
+      "address": "高雄市仁武區永仁街１６５號一樓",
+      "address_normalized": "高雄市仁武區永仁街165號一樓",
+      "lat": 22.682914,
+      "lng": 120.332658,
+      "phone": "07-3739347",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "ice",
+        "twoice"
+      ]
+    },
+    {
+      "store_id": "023581",
+      "service_id": "63581",
+      "name": "全家仁武新大灣店",
+      "city": "高雄市",
+      "district": "仁武區",
+      "postal_code": "814",
+      "road": "仁雄路",
+      "address": "高雄市仁武區仁雄路９２－６號",
+      "address_normalized": "高雄市仁武區仁雄路92-6號",
+      "lat": 22.676994,
+      "lng": 120.343506,
+      "phone": "07-3749873",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "023885",
+      "service_id": "50420",
+      "name": "全家仁武鳳仁店",
+      "city": "高雄市",
+      "district": "仁武區",
+      "postal_code": "814",
+      "road": "鳳仁路",
+      "address": "高雄市仁武區鳳仁路４５號",
+      "address_normalized": "高雄市仁武區鳳仁路45號",
+      "lat": 22.68140235,
+      "lng": 120.35516471,
+      "phone": "07-3741130",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "024941",
+      "service_id": "64941",
+      "name": "全家仁武霞海店",
+      "city": "高雄市",
+      "district": "仁武區",
+      "postal_code": "814",
+      "road": "霞海路",
+      "address": "高雄市仁武區霞海路４２號",
+      "address_normalized": "高雄市仁武區霞海路42號",
+      "lat": 22.6820838,
+      "lng": 120.32329823,
+      "phone": "07-3595512",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "025368",
+      "service_id": "59159",
+      "name": "全家仁武五和店",
+      "city": "高雄市",
+      "district": "仁武區",
+      "postal_code": "814",
+      "road": "八德西路",
+      "address": "高雄市仁武區八德西路１７８５號",
+      "address_normalized": "高雄市仁武區八德西路1785號",
+      "lat": 22.693297,
+      "lng": 120.334037,
+      "phone": "07-3741557",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "025553",
+      "service_id": "18515",
+      "name": "全家仁武仁德店",
+      "city": "高雄市",
+      "district": "仁武區",
+      "postal_code": "814",
+      "road": "仁德巷",
+      "address": "高雄市仁武區仁德巷６８號",
+      "address_normalized": "高雄市仁武區仁德巷68號",
+      "lat": 22.700217,
+      "lng": 120.351088,
+      "phone": "07-3732142",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "025980",
+      "service_id": "61821",
+      "name": "全家仁武吉仁店",
+      "city": "高雄市",
+      "district": "仁武區",
+      "postal_code": "814",
+      "road": "仁孝路",
+      "address": "高雄市仁武區仁孝路３３９號",
+      "address_normalized": "高雄市仁武區仁孝路339號",
+      "lat": 22.67453,
+      "lng": 120.346349,
+      "phone": "07-3747959",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "021118",
+      "service_id": "61118",
+      "name": "全家大社保元店",
+      "city": "高雄市",
+      "district": "大社區",
+      "postal_code": "815",
+      "road": "中正路",
+      "address": "高雄市大社區大社里中正路９５號及前方停車場",
+      "address_normalized": "高雄市大社區大社里中正路95號及前方停車場",
+      "lat": 22.733004,
+      "lng": 120.348676,
+      "phone": "07-3539656",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "024102",
+      "service_id": "63162",
+      "name": "全家大社棗安店",
+      "city": "高雄市",
+      "district": "大社區",
+      "postal_code": "815",
+      "road": "翠屏路",
+      "address": "高雄市大社區翠屏路８６－６號一樓",
+      "address_normalized": "高雄市大社區翠屏路86-6號一樓",
+      "lat": 22.730136,
+      "lng": 120.351066,
+      "phone": "07-3539916",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "024891",
+      "service_id": "64891",
+      "name": "全家大社清福店",
+      "city": "高雄市",
+      "district": "大社區",
+      "postal_code": "815",
+      "road": "中正路",
+      "address": "高雄市大社區中正路４６０－１號",
+      "address_normalized": "高雄市大社區中正路460-1號",
+      "lat": 22.7442681,
+      "lng": 120.34989901,
+      "phone": "07-3539048",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "025098",
+      "service_id": "64676",
+      "name": "全家大社大吉店",
+      "city": "高雄市",
+      "district": "大社區",
+      "postal_code": "815",
+      "road": "大吉路",
+      "address": "高雄市大社區大吉路１５５號",
+      "address_normalized": "高雄市大社區大吉路155號",
+      "lat": 22.734600000000015,
+      "lng": 120.35388502579498,
+      "phone": "07-3539953",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "019551",
+      "service_id": "54529",
+      "name": "全家岡山竹東店",
+      "city": "高雄市",
+      "district": "岡山區",
+      "postal_code": "820",
+      "road": "竹圍東街",
+      "address": "高雄市岡山區竹圍東街１６７號",
+      "address_normalized": "高雄市岡山區竹圍東街167號",
+      "lat": 22.798616,
+      "lng": 120.303964,
+      "phone": "07-6214752",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "twoice"
+      ]
+    },
+    {
+      "store_id": "019693",
+      "service_id": "19007",
+      "name": "全家岡山岡燕店",
+      "city": "高雄市",
+      "district": "岡山區",
+      "postal_code": "820",
+      "road": "岡燕路",
+      "address": "高雄市岡山區岡燕路２８９號一至二樓",
+      "address_normalized": "高雄市岡山區岡燕路289號一至二樓",
+      "lat": 22.791968,
+      "lng": 120.303437,
+      "phone": "07-6228970",
+      "ice_cream_type": "有販售（官網未細分口味類型）",
+      "ice_cream_tags": [
+        "ice"
+      ]
+    },
+    {
+      "store_id": "021226",
+      "service_id": "61226",
+      "name": "全家岡山彩虹店",
+      "city": "高雄市",
+      "district": "岡山區",
+      "postal_code": "820",
+      "road": "大德三路",
+      "address": "高雄市岡山區大德三路８８號",
+      "address_normalized": "高雄市岡山區大德三路88號",
+      "lat": 22.789228,
+      "lng": 120.298002,
+      "phone": "07-6218608",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "023261",
+      "service_id": "17126",
+      "name": "全家岡山平和店",
+      "city": "高雄市",
+      "district": "岡山區",
+      "postal_code": "820",
+      "road": "岡山路",
+      "address": "高雄市岡山區岡山路２７７之１號１樓",
+      "address_normalized": "高雄市岡山區岡山路277之1號1樓",
+      "lat": 22.794527,
+      "lng": 120.295613,
+      "phone": "07-6214732",
+      "ice_cream_type": "雙口味、特殊造型",
+      "ice_cream_tags": [
+        "twoice",
+        "famiice"
+      ]
+    },
+    {
+      "store_id": "024209",
+      "service_id": "63357",
+      "name": "全家岡山全嘉店",
+      "city": "高雄市",
+      "district": "岡山區",
+      "postal_code": "820",
+      "road": "嘉新東路",
+      "address": "高雄市岡山區嘉新東路２之２５號",
+      "address_normalized": "高雄市岡山區嘉新東路2之25號",
+      "lat": 22.808607,
+      "lng": 120.309029,
+      "phone": "07-6212407",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "024296",
+      "service_id": "19186",
+      "name": "全家岡山柳橋店",
+      "city": "高雄市",
+      "district": "岡山區",
+      "postal_code": "820",
+      "road": "柳橋西路一段",
+      "address": "高雄市岡山區柳橋西路一段２７號",
+      "address_normalized": "高雄市岡山區柳橋西路一段27號",
+      "lat": 22.789793,
+      "lng": 120.282698,
+      "phone": "07-6259480",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "019799",
+      "service_id": "18461",
+      "name": "全家路竹一甲店",
+      "city": "高雄市",
+      "district": "路竹區",
+      "postal_code": "821",
+      "road": "大仁路",
+      "address": "高雄市路竹區大仁路３２６號１樓",
+      "address_normalized": "高雄市路竹區大仁路326號1樓",
+      "lat": 22.87112,
+      "lng": 120.270756,
+      "phone": "07-6970649",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "022258",
+      "service_id": "62258",
+      "name": "全家路竹中興宜店",
+      "city": "高雄市",
+      "district": "路竹區",
+      "postal_code": "821",
+      "road": "中興路",
+      "address": "高雄市路竹區中興路１４０號",
+      "address_normalized": "高雄市路竹區中興路140號",
+      "lat": 22.85825,
+      "lng": 120.261957,
+      "phone": "07-6961279",
+      "ice_cream_type": "雙口味、特殊造型",
+      "ice_cream_tags": [
+        "twoice",
+        "famiice"
+      ]
+    },
+    {
+      "store_id": "025162",
+      "service_id": "65162",
+      "name": "全家路竹博和店",
+      "city": "高雄市",
+      "district": "路竹區",
+      "postal_code": "821",
+      "road": "中和街",
+      "address": "高雄市路竹區中和街１５０號",
+      "address_normalized": "高雄市路竹區中和街150號",
+      "lat": 22.858122,
+      "lng": 120.257867,
+      "phone": "07-6964941",
+      "ice_cream_type": "雙口味、特殊造型",
+      "ice_cream_tags": [
+        "twoice",
+        "famiice"
+      ]
+    },
+    {
+      "store_id": "025911",
+      "service_id": "54927",
+      "name": "全家路竹竹東店",
+      "city": "高雄市",
+      "district": "路竹區",
+      "postal_code": "821",
+      "road": "中山路",
+      "address": "高雄市路竹區中山路７１１號",
+      "address_normalized": "高雄市路竹區中山路711號",
+      "lat": 22.864854,
+      "lng": 120.257211,
+      "phone": "07-6964823",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "023417",
+      "service_id": "62913",
+      "name": "全家阿蓮雙蓮店",
+      "city": "高雄市",
+      "district": "阿蓮區",
+      "postal_code": "822",
+      "road": "民生路",
+      "address": "高雄市阿蓮區民生路１４２號",
+      "address_normalized": "高雄市阿蓮區民生路142號",
+      "lat": 22.88397,
+      "lng": 120.326719,
+      "phone": "07-6317781",
+      "ice_cream_type": "雙口味、特殊造型",
+      "ice_cream_tags": [
+        "twoice",
+        "famiice"
+      ]
+    },
+    {
+      "store_id": "026429",
+      "service_id": "14325",
+      "name": "全家阿蓮忠孝店",
+      "city": "高雄市",
+      "district": "阿蓮區",
+      "postal_code": "822",
+      "road": "忠孝路",
+      "address": "高雄市阿蓮區忠孝路２３２號。２３６號１樓",
+      "address_normalized": "高雄市阿蓮區忠孝路232號。236號1樓",
+      "lat": 22.878863,
+      "lng": 120.328391,
+      "phone": "07-6311535",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "020247",
+      "service_id": "50099",
+      "name": "全家燕巢義大店",
+      "city": "高雄市",
+      "district": "燕巢區",
+      "postal_code": "824",
+      "road": "義大路",
+      "address": "高雄市燕巢區義大路８號",
+      "address_normalized": "高雄市燕巢區義大路8號",
+      "lat": 22.763158,
+      "lng": 120.362156,
+      "phone": "07-6152029",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "021971",
+      "service_id": "61971",
+      "name": "全家燕巢深水店",
+      "city": "高雄市",
+      "district": "燕巢區",
+      "postal_code": "824",
+      "road": "大仁路",
+      "address": "高雄市燕巢區大仁路２之５號",
+      "address_normalized": "高雄市燕巢區大仁路2之5號",
+      "lat": 22.771456,
+      "lng": 120.386912,
+      "phone": "07-6151595",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "016950",
+      "service_id": "56950",
+      "name": "全家橋頭合興店",
+      "city": "高雄市",
+      "district": "橋頭區",
+      "postal_code": "825",
+      "road": "樹德路",
+      "address": "高雄市橋頭區樹德路７５－８號",
+      "address_normalized": "高雄市橋頭區樹德路75-8號",
+      "lat": 22.76119,
+      "lng": 120.304322,
+      "phone": "07-6119030",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "021778",
+      "service_id": "19812",
+      "name": "全家橋頭糖廠店",
+      "city": "高雄市",
+      "district": "橋頭區",
+      "postal_code": "825",
+      "road": "糖廠路",
+      "address": "高雄市橋頭區糖廠路２－１號一樓",
+      "address_normalized": "高雄市橋頭區糖廠路2-1號一樓",
+      "lat": 22.754577,
+      "lng": 120.312446,
+      "phone": "07-6118547",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "024585",
+      "service_id": "64585",
+      "name": "全家橋頭五里林店",
+      "city": "高雄市",
+      "district": "橋頭區",
+      "postal_code": "825",
+      "road": "五林路",
+      "address": "高雄市橋頭區五林路１０６－３號",
+      "address_normalized": "高雄市橋頭區五林路106-3號",
+      "lat": 22.762448,
+      "lng": 120.293549,
+      "phone": "07-6117642",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "019335",
+      "service_id": "57746",
+      "name": "全家梓官蚵仔寮店",
+      "city": "高雄市",
+      "district": "梓官區",
+      "postal_code": "826",
+      "road": "漁港二路",
+      "address": "高雄市梓官區漁港二路１３號",
+      "address_normalized": "高雄市梓官區漁港二路13號",
+      "lat": 22.727146,
+      "lng": 120.254793,
+      "phone": "07-6107313",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "ice",
+        "twoice"
+      ]
+    },
+    {
+      "store_id": "024351",
+      "service_id": "63656",
+      "name": "全家梓官蚵發店",
+      "city": "高雄市",
+      "district": "梓官區",
+      "postal_code": "826",
+      "road": "赤崁南路",
+      "address": "高雄市梓官區赤崁南路１２７號１樓",
+      "address_normalized": "高雄市梓官區赤崁南路127號1樓",
+      "lat": 22.73468,
+      "lng": 120.249343,
+      "phone": "07-6106760",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "024573",
+      "service_id": "52938",
+      "name": "全家彌陀虱目魚店",
+      "city": "高雄市",
+      "district": "彌陀區",
+      "postal_code": "827",
+      "road": "中正路",
+      "address": "高雄市彌陀區中正路５０號一樓",
+      "address_normalized": "高雄市彌陀區中正路50號一樓",
+      "lat": 22.780198,
+      "lng": 120.24958,
+      "phone": "07-6101475",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "twoice"
+      ]
+    },
+    {
+      "store_id": "021071",
+      "service_id": "61071",
+      "name": "全家湖內保昇店",
+      "city": "高雄市",
+      "district": "湖內區",
+      "postal_code": "829",
+      "road": "信義路",
+      "address": "高雄市湖內區信義路３４８號壹樓",
+      "address_normalized": "高雄市湖內區信義路348號壹樓",
+      "lat": 22.906304,
+      "lng": 120.214772,
+      "phone": "07-6998269",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "023327",
+      "service_id": "62719",
+      "name": "全家湖內昇華店",
+      "city": "高雄市",
+      "district": "湖內區",
+      "postal_code": "829",
+      "road": "保生路",
+      "address": "高雄市湖內區保生路１００號",
+      "address_normalized": "高雄市湖內區保生路100號",
+      "lat": 22.906858010293377,
+      "lng": 120.22405884655763,
+      "phone": "07-6998073",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "024246",
+      "service_id": "17469",
+      "name": "全家湖內大湖店",
+      "city": "高雄市",
+      "district": "湖內區",
+      "postal_code": "829",
+      "road": "中山路一段",
+      "address": "高雄市湖內區大湖里中山路一段４９３號",
+      "address_normalized": "高雄市湖內區大湖里中山路一段493號",
+      "lat": 22.887895,
+      "lng": 120.242768,
+      "phone": "07-6930921",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "ice",
+        "twoice"
+      ]
+    },
+    {
+      "store_id": "016048",
+      "service_id": "56048",
+      "name": "全家鳳山平等店",
+      "city": "高雄市",
+      "district": "鳳山區",
+      "postal_code": "830",
+      "road": "平等路",
+      "address": "高雄市鳳山區平等路４１－１號",
+      "address_normalized": "高雄市鳳山區平等路41-1號",
+      "lat": 22.624806,
+      "lng": 120.35247,
+      "phone": "07-7408446",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "016488",
+      "service_id": "17314",
+      "name": "全家鳳山光華店",
+      "city": "高雄市",
+      "district": "鳳山區",
+      "postal_code": "830",
+      "road": "五甲一路",
+      "address": "高雄市鳳山區五甲一路１４９號",
+      "address_normalized": "高雄市鳳山區五甲一路149號",
+      "lat": 22.6194888352567,
+      "lng": 120.356109532594,
+      "phone": "07-7901684",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "016690",
+      "service_id": "19097",
+      "name": "全家鳳山鳳埤店",
+      "city": "高雄市",
+      "district": "鳳山區",
+      "postal_code": "830",
+      "road": "中山東路",
+      "address": "高雄市鳳山區中山東路２９２號",
+      "address_normalized": "高雄市鳳山區中山東路292號",
+      "lat": 22.627547,
+      "lng": 120.379314,
+      "phone": "07-7031187",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "twoice"
+      ]
+    },
+    {
+      "store_id": "017052",
+      "service_id": "17096",
+      "name": "全家鳳山瑞興店",
+      "city": "高雄市",
+      "district": "鳳山區",
+      "postal_code": "830",
+      "road": "瑞興路",
+      "address": "高雄市鳳山區瑞興路１２０號",
+      "address_normalized": "高雄市鳳山區瑞興路120號",
+      "lat": 22.625751,
+      "lng": 120.366809,
+      "phone": "07-7191407",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "twoice"
+      ]
+    },
+    {
+      "store_id": "017636",
+      "service_id": "17427",
+      "name": "全家鳳山自強店",
+      "city": "高雄市",
+      "district": "鳳山區",
+      "postal_code": "830",
+      "road": "自強二路",
+      "address": "高雄市鳳山區自強二路１４７號，１４９號",
+      "address_normalized": "高雄市鳳山區自強二路147號，149號",
+      "lat": 22.596492,
+      "lng": 120.327083,
+      "phone": "07-8314209",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "ice",
+        "twoice"
+      ]
+    },
+    {
+      "store_id": "017823",
+      "service_id": "57823",
+      "name": "全家鳳山東德店",
+      "city": "高雄市",
+      "district": "鳳山區",
+      "postal_code": "830",
+      "road": "大東二路",
+      "address": "高雄市鳳山區和德里大東二路４３之１號",
+      "address_normalized": "高雄市鳳山區和德里大東二路43之1號",
+      "lat": 22.620014,
+      "lng": 120.359894,
+      "phone": "07-7196797",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "ice",
+        "twoice"
+      ]
+    },
+    {
+      "store_id": "019337",
+      "service_id": "51945",
+      "name": "全家鳳山誠義店",
+      "city": "高雄市",
+      "district": "鳳山區",
+      "postal_code": "830",
+      "road": "誠義路",
+      "address": "高雄市鳳山區誠義路１１９號",
+      "address_normalized": "高雄市鳳山區誠義路119號",
+      "lat": 22.608865,
+      "lng": 120.360328,
+      "phone": "07-7406564",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "twoice"
+      ]
+    },
+    {
+      "store_id": "020410",
+      "service_id": "17064",
+      "name": "全家鳳山中崙店",
+      "city": "高雄市",
+      "district": "鳳山區",
+      "postal_code": "830",
+      "road": "中崙四路",
+      "address": "高雄市鳳山區中崙四路１號",
+      "address_normalized": "高雄市鳳山區中崙四路1號",
+      "lat": 22.599192,
+      "lng": 120.352751,
+      "phone": "07-7535784",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "020420",
+      "service_id": "60420",
+      "name": "全家鳳山衡濱店",
+      "city": "高雄市",
+      "district": "鳳山區",
+      "postal_code": "830",
+      "road": "文衡路",
+      "address": "高雄市鳳山區文衡路４３９、４４１號一樓",
+      "address_normalized": "高雄市鳳山區文衡路439、441號一樓",
+      "lat": 22.641004,
+      "lng": 120.348674,
+      "phone": "07-7775735",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "020738",
+      "service_id": "18263",
+      "name": "全家鳳山埤頂店",
+      "city": "高雄市",
+      "district": "鳳山區",
+      "postal_code": "830",
+      "road": "中山東路",
+      "address": "高雄市鳳山區中山東路５４５號一樓",
+      "address_normalized": "高雄市鳳山區中山東路545號一樓",
+      "lat": 22.628886,
+      "lng": 120.381323,
+      "phone": "07-7021821",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "020868",
+      "service_id": "60868",
+      "name": "全家鳳山牛稠埔店",
+      "city": "高雄市",
+      "district": "鳳山區",
+      "postal_code": "830",
+      "road": "文龍東路",
+      "address": "高雄市鳳山區文龍東路１７０號",
+      "address_normalized": "高雄市鳳山區文龍東路170號",
+      "lat": 22.6411,
+      "lng": 120.3703,
+      "phone": "07-7352756",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "020872",
+      "service_id": "18283",
+      "name": "全家鳳山天興店",
+      "city": "高雄市",
+      "district": "鳳山區",
+      "postal_code": "830",
+      "road": "天興街",
+      "address": "高雄市鳳山區天興街５３號",
+      "address_normalized": "高雄市鳳山區天興街53號",
+      "lat": 22.593333,
+      "lng": 120.330558,
+      "phone": "07-8230826",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "twoice"
+      ]
+    },
+    {
+      "store_id": "021453",
+      "service_id": "50703",
+      "name": "全家鳳山新福店",
+      "city": "高雄市",
+      "district": "鳳山區",
+      "postal_code": "830",
+      "road": "五福二路",
+      "address": "高雄市鳳山區五福二路１１５號",
+      "address_normalized": "高雄市鳳山區五福二路115號",
+      "lat": 22.58775235,
+      "lng": 120.32699471,
+      "phone": "07-7689717",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "twoice"
+      ]
+    },
+    {
+      "store_id": "022150",
+      "service_id": "17166",
+      "name": "全家鳳山文華店",
+      "city": "高雄市",
+      "district": "鳳山區",
+      "postal_code": "830",
+      "road": "青年路二段",
+      "address": "高雄市鳳山區青年路二段１７１號",
+      "address_normalized": "高雄市鳳山區青年路二段171號",
+      "lat": 22.634818,
+      "lng": 120.350036,
+      "phone": "07-7805255",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "022297",
+      "service_id": "53403",
+      "name": "全家鳳山三誠店",
+      "city": "高雄市",
+      "district": "鳳山區",
+      "postal_code": "830",
+      "road": "三誠路",
+      "address": "高雄市鳳山區三誠路９９號",
+      "address_normalized": "高雄市鳳山區三誠路99號",
+      "lat": 22.5942419617203,
+      "lng": 120.32422904047,
+      "phone": "07-8154389",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "023071",
+      "service_id": "18488",
+      "name": "全家鳳山華興店",
+      "city": "高雄市",
+      "district": "鳳山區",
+      "postal_code": "830",
+      "road": "南華路",
+      "address": "高雄市鳳山區南華路１７１號１樓",
+      "address_normalized": "高雄市鳳山區南華路171號1樓",
+      "lat": 22.603488,
+      "lng": 120.337177,
+      "phone": "07-7260571",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "023288",
+      "service_id": "52136",
+      "name": "全家鳳山文山店",
+      "city": "高雄市",
+      "district": "鳳山區",
+      "postal_code": "830",
+      "road": "青年路二段",
+      "address": "高雄市鳳山區青年路二段４６０號一樓",
+      "address_normalized": "高雄市鳳山區青年路二段460號一樓",
+      "lat": 22.643903,
+      "lng": 120.351693,
+      "phone": "07-7778107",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "ice",
+        "twoice"
+      ]
+    },
+    {
+      "store_id": "024366",
+      "service_id": "18739",
+      "name": "全家鳳山聖王店",
+      "city": "高雄市",
+      "district": "鳳山區",
+      "postal_code": "830",
+      "road": "光復路一段",
+      "address": "高雄市鳳山區光復路一段５２號一樓",
+      "address_normalized": "高雄市鳳山區光復路一段52號一樓",
+      "lat": 22.629194,
+      "lng": 120.352745,
+      "phone": "07-7191152",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "ice",
+        "twoice"
+      ]
+    },
+    {
+      "store_id": "024611",
+      "service_id": "64611",
+      "name": "全家鳳山海聖店",
+      "city": "高雄市",
+      "district": "鳳山區",
+      "postal_code": "830",
+      "road": "海洋二路",
+      "address": "高雄市鳳山區海洋二路４２號",
+      "address_normalized": "高雄市鳳山區海洋二路42號",
+      "lat": 22.610327,
+      "lng": 120.346738,
+      "phone": "07-7651947",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "ice",
+        "twoice"
+      ]
+    },
+    {
+      "store_id": "024626",
+      "service_id": "58201",
+      "name": "全家鳳山鳳彥店",
+      "city": "高雄市",
+      "district": "鳳山區",
+      "postal_code": "830",
+      "road": "鳳甲路",
+      "address": "高雄市鳳山區鳳甲路４１８號",
+      "address_normalized": "高雄市鳳山區鳳甲路418號",
+      "lat": 22.596261,
+      "lng": 120.345378,
+      "phone": "07-7926356",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "024994",
+      "service_id": "52690",
+      "name": "全家鳳山鳳翔店",
+      "city": "高雄市",
+      "district": "鳳山區",
+      "postal_code": "830",
+      "road": "中山東路",
+      "address": "高雄市鳳山區中山東路２３４巷５３號",
+      "address_normalized": "高雄市鳳山區中山東路234巷53號",
+      "lat": 22.625348,
+      "lng": 120.377196,
+      "phone": "07-7022294",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "025156",
+      "service_id": "53743",
+      "name": "全家鳳山頂庄店",
+      "city": "高雄市",
+      "district": "鳳山區",
+      "postal_code": "830",
+      "road": "過勇路",
+      "address": "高雄市鳳山區過勇路１１１號",
+      "address_normalized": "高雄市鳳山區過勇路111號",
+      "lat": 22.588122,
+      "lng": 120.362662,
+      "phone": "07-7925213",
+      "ice_cream_type": "雙口味、特殊造型",
+      "ice_cream_tags": [
+        "twoice",
+        "famiice"
+      ]
+    },
+    {
+      "store_id": "025728",
+      "service_id": "58826",
+      "name": "全家鳳山鳳庄店",
+      "city": "高雄市",
+      "district": "鳳山區",
+      "postal_code": "830",
+      "road": "鳳頂路",
+      "address": "高雄市鳳山區鳳頂路１８１號",
+      "address_normalized": "高雄市鳳山區鳳頂路181號",
+      "lat": 22.58858235,
+      "lng": 120.35852471,
+      "phone": "07-7918768",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "025812",
+      "service_id": "64763",
+      "name": "全家鳳山幸福店",
+      "city": "高雄市",
+      "district": "鳳山區",
+      "postal_code": "830",
+      "road": "新富路",
+      "address": "高雄市鳳山區新富路４５２號",
+      "address_normalized": "高雄市鳳山區新富路452號",
+      "lat": 22.6129,
+      "lng": 120.346238,
+      "phone": "07-7634032",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "026154",
+      "service_id": "62153",
+      "name": "全家鳳山文濱店",
+      "city": "高雄市",
+      "district": "鳳山區",
+      "postal_code": "830",
+      "road": "文濱路",
+      "address": "高雄市鳳山區文濱路１４３號１樓",
+      "address_normalized": "高雄市鳳山區文濱路143號1樓",
+      "lat": 22.64464,
+      "lng": 120.350052,
+      "phone": "07-7776390",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "ice",
+        "twoice"
+      ]
+    },
+    {
+      "store_id": "026337",
+      "service_id": "17069",
+      "name": "全家鳳山新富店",
+      "city": "高雄市",
+      "district": "鳳山區",
+      "postal_code": "830",
+      "road": "新富路",
+      "address": "高雄市鳳山區新富路３９８號１樓",
+      "address_normalized": "高雄市鳳山區新富路398號1樓",
+      "lat": 22.612752,
+      "lng": 120.344146,
+      "phone": "07-7668853",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "ice",
+        "twoice"
+      ]
+    },
+    {
+      "store_id": "026338",
+      "service_id": "64961",
+      "name": "全家鳳山鳳學店",
+      "city": "高雄市",
+      "district": "鳳山區",
+      "postal_code": "830",
+      "road": "中山東路",
+      "address": "高雄市鳳山區中山東路１９２巷１２５號、１２７號一樓",
+      "address_normalized": "高雄市鳳山區中山東路192巷125號、127號一樓",
+      "lat": 22.623987,
+      "lng": 120.37929,
+      "phone": "07-7030034",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "026371",
+      "service_id": "53615",
+      "name": "全家鳳山鎮北店",
+      "city": "高雄市",
+      "district": "鳳山區",
+      "postal_code": "830",
+      "road": "鳳北路",
+      "address": "高雄市鳳山區鳳北路６３號１樓。２樓",
+      "address_normalized": "高雄市鳳山區鳳北路63號1樓。2樓",
+      "lat": 22.640952,
+      "lng": 120.367024,
+      "phone": "07-7337069",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "018858",
+      "service_id": "58858",
+      "name": "全家大發仁忠店",
+      "city": "高雄市",
+      "district": "大寮區",
+      "postal_code": "831",
+      "road": "仁忠路",
+      "address": "高雄市大寮區仁忠路１０３號",
+      "address_normalized": "高雄市大寮區仁忠路103號",
+      "lat": 22.592459,
+      "lng": 120.399298,
+      "phone": "07-7874328",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "019077",
+      "service_id": "59077",
+      "name": "全家大發內厝店",
+      "city": "高雄市",
+      "district": "大寮區",
+      "postal_code": "831",
+      "road": "內厝路",
+      "address": "高雄市大寮區內厝路３０８號（配送用）",
+      "address_normalized": "高雄市大寮區內厝路308號（配送用）",
+      "lat": 22.608791,
+      "lng": 120.389405,
+      "phone": "07-7827898",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "021858",
+      "service_id": "54370",
+      "name": "全家大發輔大二店",
+      "city": "高雄市",
+      "district": "大寮區",
+      "postal_code": "831",
+      "road": "進學路",
+      "address": "高雄市大寮區進學路１５１號",
+      "address_normalized": "高雄市大寮區進學路151號",
+      "lat": 22.603831,
+      "lng": 120.391263,
+      "phone": "07-7826753",
+      "ice_cream_type": "雙口味、特殊造型",
+      "ice_cream_tags": [
+        "twoice",
+        "famiice"
+      ]
+    },
+    {
+      "store_id": "022989",
+      "service_id": "57492",
+      "name": "全家大發新發店",
+      "city": "高雄市",
+      "district": "大寮區",
+      "postal_code": "831",
+      "road": "鳳林三路",
+      "address": "高雄市大寮區鳳林三路４０５號",
+      "address_normalized": "高雄市大寮區鳳林三路405號",
+      "lat": 22.60301,
+      "lng": 120.39655,
+      "phone": "07-7835368",
+      "ice_cream_type": "雙口味、特殊造型",
+      "ice_cream_tags": [
+        "twoice",
+        "famiice"
+      ]
+    },
+    {
+      "store_id": "023411",
+      "service_id": "63411",
+      "name": "全家和發廣場店",
+      "city": "高雄市",
+      "district": "大寮區",
+      "postal_code": "831",
+      "road": "上發二路",
+      "address": "高雄市大寮區上發二路６５號１樓",
+      "address_normalized": "高雄市大寮區上發二路65號1樓",
+      "lat": 22.593409,
+      "lng": 120.429137,
+      "phone": "07-7870504",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "025115",
+      "service_id": "61743",
+      "name": "全家大發四維店",
+      "city": "高雄市",
+      "district": "大寮區",
+      "postal_code": "831",
+      "road": "四維路",
+      "address": "高雄市大寮區四維路２８６號",
+      "address_normalized": "高雄市大寮區四維路286號",
+      "lat": 22.637049,
+      "lng": 120.396933,
+      "phone": "07-7031279",
+      "ice_cream_type": "有販售（官網未細分口味類型）",
+      "ice_cream_tags": [
+        "ice"
+      ]
+    },
+    {
+      "store_id": "025849",
+      "service_id": "51997",
+      "name": "全家大發仁愛店",
+      "city": "高雄市",
+      "district": "大寮區",
+      "postal_code": "831",
+      "road": "仁愛路",
+      "address": "高雄市大寮區仁愛路２２號",
+      "address_normalized": "高雄市大寮區仁愛路22號",
+      "lat": 22.636415,
+      "lng": 120.394717,
+      "phone": "07-7012590",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "026199",
+      "service_id": "59593",
+      "name": "全家大發翁園店",
+      "city": "高雄市",
+      "district": "大寮區",
+      "postal_code": "831",
+      "road": "巷尾路",
+      "address": "高雄市大寮區巷尾路２之１號",
+      "address_normalized": "高雄市大寮區巷尾路2之1號",
+      "lat": 22.618039,
+      "lng": 120.40795,
+      "phone": "07-7835977",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "023590",
+      "service_id": "18378",
+      "name": "全家林園鳳林店",
+      "city": "高雄市",
+      "district": "林園區",
+      "postal_code": "832",
+      "road": "鳳林路一段",
+      "address": "高雄市林園區鳳林路一段９２號",
+      "address_normalized": "高雄市林園區鳳林路一段92號",
+      "lat": 22.50393235,
+      "lng": 120.39788471,
+      "phone": "07-6436091",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "025687",
+      "service_id": "65687",
+      "name": "全家林園王公店",
+      "city": "高雄市",
+      "district": "林園區",
+      "postal_code": "832",
+      "road": "王公路",
+      "address": "高雄市林園區王公路９９號",
+      "address_normalized": "高雄市林園區王公路99號",
+      "lat": 22.512268,
+      "lng": 120.392388,
+      "phone": "07-6417152",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "019539",
+      "service_id": "12822",
+      "name": "全家鳥松濱湖店",
+      "city": "高雄市",
+      "district": "鳥松區",
+      "postal_code": "833",
+      "road": "文前路",
+      "address": "高雄市鳥松區文前路３巷２１－１號",
+      "address_normalized": "高雄市鳥松區文前路3巷21-1號",
+      "lat": 22.662785,
+      "lng": 120.35839,
+      "phone": "07-7352906",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "024819",
+      "service_id": "59389",
+      "name": "全家鳥松志榛店",
+      "city": "高雄市",
+      "district": "鳥松區",
+      "postal_code": "833",
+      "road": "本館路",
+      "address": "高雄市鳥松區本館路１００號１樓",
+      "address_normalized": "高雄市鳥松區本館路100號1樓",
+      "lat": 22.653692,
+      "lng": 120.338433,
+      "phone": "07-3707758",
+      "ice_cream_type": "有販售（官網未細分口味類型）",
+      "ice_cream_tags": [
+        "ice"
+      ]
+    },
+    {
+      "store_id": "016487",
+      "service_id": "17970",
+      "name": "全家大樹義大一店",
+      "city": "高雄市",
+      "district": "大樹區",
+      "postal_code": "840",
+      "road": "學城路一段",
+      "address": "高雄市大樹區學城路一段１號（學生活動中心）",
+      "address_normalized": "高雄市大樹區學城路一段1號（學生活動中心）",
+      "lat": 22.726331,
+      "lng": 120.406437,
+      "phone": "07-6578913",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "023301",
+      "service_id": "18737",
+      "name": "全家大樹水興店",
+      "city": "高雄市",
+      "district": "大樹區",
+      "postal_code": "840",
+      "road": "中山路",
+      "address": "高雄市大樹區水寮里中山路１７４號",
+      "address_normalized": "高雄市大樹區水寮里中山路174號",
+      "lat": 22.666836,
+      "lng": 120.409179,
+      "phone": "07-6526780",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "023493",
+      "service_id": "63493",
+      "name": "全家大樹旺萊店",
+      "city": "高雄市",
+      "district": "大樹區",
+      "postal_code": "840",
+      "road": "中正一路",
+      "address": "高雄市大樹區中正一路２３９號",
+      "address_normalized": "高雄市大樹區中正一路239號",
+      "lat": 22.68653582292903,
+      "lng": 120.43347942327881,
+      "phone": "07-6527877",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "ice",
+        "twoice"
+      ]
+    },
+    {
+      "store_id": "021915",
+      "service_id": "17451",
+      "name": "全家旗山車站店",
+      "city": "高雄市",
+      "district": "旗山區",
+      "postal_code": "842",
+      "road": "大同街",
+      "address": "高雄市旗山區大同街２３號",
+      "address_normalized": "高雄市旗山區大同街23號",
+      "lat": 22.883606,
+      "lng": 120.484507,
+      "phone": "07-6626300",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "025518",
+      "service_id": "55113",
+      "name": "全家美濃泰安店",
+      "city": "高雄市",
+      "district": "美濃區",
+      "postal_code": "843",
+      "road": "中正路一段",
+      "address": "高雄市美濃區中正路一段５３號",
+      "address_normalized": "高雄市美濃區中正路一段53號",
+      "lat": 22.90015,
+      "lng": 120.541984,
+      "phone": "07-6812061",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "023986",
+      "service_id": "55157",
+      "name": "全家六龜農會店",
+      "city": "高雄市",
+      "district": "六龜區",
+      "postal_code": "844",
+      "road": "光復路",
+      "address": "高雄市六龜區光復路１０９號",
+      "address_normalized": "高雄市六龜區光復路109號",
+      "lat": 22.995013,
+      "lng": 120.635486,
+      "phone": "07-6891095",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "twoice"
+      ]
+    },
+    {
+      "store_id": "018575",
+      "service_id": "58575",
+      "name": "全家內門羅漢門店",
+      "city": "高雄市",
+      "district": "內門區",
+      "postal_code": "845",
+      "road": "南屏路",
+      "address": "高雄市內門區南屏路２３５號",
+      "address_normalized": "高雄市內門區南屏路235號",
+      "lat": 22.923357,
+      "lng": 120.45402,
+      "phone": "07-6672369",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "015948",
+      "service_id": "55948",
+      "name": "全家杉林農會店",
+      "city": "高雄市",
+      "district": "杉林區",
+      "postal_code": "846",
+      "road": "清水路",
+      "address": "高雄市杉林區清水路４５號",
+      "address_normalized": "高雄市杉林區清水路45號",
+      "lat": 22.964164,
+      "lng": 120.531793,
+      "phone": "07-6774509",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "ice",
+        "twoice"
+      ]
+    },
+    {
+      "store_id": "016863",
+      "service_id": "52137",
+      "name": "全家茄萣民治店",
+      "city": "高雄市",
+      "district": "茄萣區",
+      "postal_code": "852",
+      "road": "民治路",
+      "address": "高雄市茄萣區民治路１０１號１＆２＆３樓",
+      "address_normalized": "高雄市茄萣區民治路101號1＆2＆3樓",
+      "lat": 22.874935,
+      "lng": 120.19565,
+      "phone": "07-6988573",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "025222",
+      "service_id": "18370",
+      "name": "全家茄萣白砂崙店",
+      "city": "高雄市",
+      "district": "茄萣區",
+      "postal_code": "852",
+      "road": "白砂路",
+      "address": "高雄市茄萣區白砂路２４３號１樓",
+      "address_normalized": "高雄市茄萣區白砂路243號1樓",
+      "lat": 22.913101,
+      "lng": 120.185084,
+      "phone": "07-6903182",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "ice",
+        "twoice"
+      ]
+    }
+  ]
+}

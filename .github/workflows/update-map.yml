@@ -1,0 +1,46 @@
+name: Weekly Update Fami!ce Ice Cream Map (All Taiwan)
+
+on:
+  # 全家官網每週三統一更新店鋪服務項目，因此固定於每週四台北時間 06:00（UTC 週三 22:00）自動更新全台灣 22 縣市
+  schedule:
+    - cron: "0 22 * * 3"
+  # 也支援隨時在 GitHub 網頁點「Run workflow」按鈕立即手動更新
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-map:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Crawl latest FamilyMart Fami!ce stores (All 22 Taiwan cities)
+        run: python3 crawler.py --city ALL --output stores_taiwan.json --force
+
+      - name: Build portable HTML and GitHub Pages site
+        run: |
+          python3 build_single_html.py --data stores_taiwan.json --output famicream_map_portable.html
+          python3 build_single_html.py --data stores_taiwan.json --output docs/index.html
+
+      - name: Commit and push updated data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add stores_taiwan.json famicream_map_portable.html docs/index.html
+          if git diff --cached --quiet; then
+            echo "資料沒有變動，無需提交。"
+          else
+            git commit -m "chore: weekly update all-Taiwan Fami!ce store map"
+            git push
+          fi

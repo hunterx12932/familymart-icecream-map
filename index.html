@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8" />
+  <!-- 鎖定手機螢幕縮放，避免點擊地圖按鈕時誤觸網頁雙指放大 -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <!-- 設定手機瀏覽器頂部狀態列主題色（全家品牌綠），以及加入主畫面後的 App 顯示模式 -->
+  <meta name="theme-color" content="#00893D" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <title>全家 Fami!ce 霜淇淋地圖（全台灣版）</title>
+
+  <!-- Leaflet 互動地圖套件樣式表 -->
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    crossorigin=""
+  />
+  <!-- 注意：以下 BUILD:CSS 標記供 build_single_html.py 自動替換為內嵌 <style>，請勿刪除 -->
+  <!-- BUILD:CSS -->
+  <link rel="stylesheet" href="style.css" />
+  <!-- /BUILD:CSS -->
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- 頂部浮動控制列：標題、門市計數、縣市＋行政區雙層篩選、全覽重設按鈕 -->
+    <header class="top-bar" role="banner">
+      <div class="brand-row">
+        <div class="brand-title-group">
+          <!-- 改用內嵌向量 SVG 霜淇淋圖示，避免無彩色 Emoji 字型的裝置出現缺字方框 -->
+          <span class="brand-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 2.5C10.5 4.2 9.4 5.5 9.4 7.1C9.4 7.3 9.4 7.5 9.5 7.7C8.2 8.1 7.3 9.2 7.3 10.5C7.3 10.7 7.3 10.9 7.4 11.1C6.6 11.5 6.1 12.3 6.1 13.2C6.1 14.4 7.1 15.3 8.3 15.3H15.7C16.9 15.3 17.9 14.4 17.9 13.2C17.9 12.3 17.4 11.5 16.6 11.1C16.7 10.9 16.7 10.7 16.7 10.5C16.7 9.2 15.8 8.1 14.5 7.7C14.6 7.5 14.6 7.3 14.6 7.1C14.6 5.5 13.5 4.2 12 2.5Z" fill="#FFFDF7"/>
+              <path d="M8.5 15.3L12 22L15.5 15.3H8.5Z" fill="#F6C16C"/>
+              <path d="M9.6 17.4H14.4M10.7 19.5H13.3" stroke="#D99432" stroke-width="1.1" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <div>
+            <h1 class="brand-title">全家 Fami!ce 霜淇淋地圖</h1>
+            <p id="metaInfo" class="brand-subtitle">載入全台灣官方門市資料中…</p>
+          </div>
+        </div>
+        <!-- 目前篩選範圍內的門市總數徽章 -->
+        <div id="storeCountBadge" class="count-badge" aria-live="polite">-- 家</div>
+      </div>
+
+      <!-- 縣市＋行政區雙層快速篩選列 -->
+      <div class="filter-row">
+        <label for="citySelect" class="sr-only">選擇縣市</label>
+        <select id="citySelect" class="filter-select city-select" aria-label="篩選縣市">
+          <option value="高雄市">高雄市</option>
+        </select>
+
+        <label for="districtSelect" class="sr-only">選擇行政區</label>
+        <select id="districtSelect" class="filter-select district-select" aria-label="篩選行政區">
+          <option value="ALL">全部行政區</option>
+        </select>
+
+        <button id="resetViewBtn" type="button" class="icon-btn" title="檢視目前區域全覽" aria-label="檢視目前區域全覽">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="15 3 21 3 21 9"></polyline>
+            <polyline points="9 21 3 21 3 15"></polyline>
+            <line x1="21" y1="3" x2="14" y2="10"></line>
+            <line x1="3" y1="21" x2="10" y2="14"></line>
+          </svg>
+          <span class="icon-btn-label">全覽</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- 手動點地圖定位模式提示條：當本機開啟或 GPS 被拒權時，讓使用者直接點地圖設位置 -->
+    <div id="manualPinBanner" class="manual-pin-banner" hidden>
+      <span>請在地圖上點擊你的位置，立即標記並尋找附近霜淇淋門市</span>
+      <button id="cancelManualPinBtn" type="button" class="banner-close-btn">取消</button>
+    </div>
+
+    <!-- Leaflet 地圖主畫布 -->
+    <main id="map" class="map-canvas" aria-label="全家霜淇淋門市地圖"></main>
+
+    <!-- 右下角浮動 GPS 定位按鈕（跨全台灣自動找附近 5 公里內門市） -->
+    <button
+      id="locateBtn"
+      type="button"
+      class="fab-locate"
+      aria-label="尋找我附近的冰"
+    >
+      <span class="fab-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 21s-6-5.2-6-10a6 6 0 1 1 12 0c0 4.8-6 10-6 10z"></path>
+          <circle cx="12" cy="11" r="2.3" fill="currentColor" stroke="none"></circle>
+        </svg>
+      </span>
+      <span class="fab-text">尋找我附近的冰</span>
+    </button>
+
+    <!-- 底部非阻塞 Toast 提示條容器（所有成功／失敗提示都由這裡滑出，絕不用原生 alert） -->
+    <div id="toastContainer" class="toast-container" role="status" aria-live="polite"></div>
+  </div>
+
+  <!-- Leaflet 互動地圖主程式 -->
+  <script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    crossorigin=""
+  ></script>
+  <!-- 注意：以下 BUILD:DATA 與 BUILD:JS 標記供 build_single_html.py 自動內嵌資料與腳本，請勿刪除 -->
+  <!-- BUILD:DATA -->
+  <!-- BUILD:JS -->
+  <script src="app.js"></script>
+  <!-- /BUILD:JS -->
+</body>
+</html>
