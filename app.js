@@ -39,6 +39,7 @@
     filteredStores: [],     // 目前地圖上正在顯示的門市陣列
     selectedCity: PREFERRED_DEFAULT_CITY,
     selectedDistrict: "ALL",
+    selectedType: "ALL",    // 目前選中的霜淇淋類型篩選（ALL / single / double / special / general）
     userLocation: null,     // 使用者目前座標 { lat, lng, accuracy }
     manualPinMode: false,   // 是否處於「手動點擊地圖設位置」備援模式
     toastTimer: null,       // Toast 自動消失計時器
@@ -51,6 +52,7 @@
     storeCountBadge: document.getElementById("storeCountBadge"),
     citySelect: document.getElementById("citySelect"),
     districtSelect: document.getElementById("districtSelect"),
+    typeFilterRow: document.getElementById("typeFilterRow"),
     resetViewBtn: document.getElementById("resetViewBtn"),
     locateBtn: document.getElementById("locateBtn"),
     toastContainer: document.getElementById("toastContainer"),
@@ -210,10 +212,31 @@
     });
   }
 
-  // 內嵌向量 SVG 圖示（確保全平台顯示銳利一致，不依賴作業系統 Emoji 字型）
-  const ICE_CONE_SVG =
+  // 內嵌向量 SVG 圖示（依 4 種店型設計不同樣式，確保全平台顯示銳利一致）
+  // 1. 單口味／一般販售：經典奶油霜淇淋甜筒
+  const ICE_CONE_SINGLE_SVG =
     '<svg class="ice-marker-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">' +
     '<path d="M12 2.5C10.5 4.2 9.4 5.5 9.4 7.1C9.4 7.3 9.4 7.5 9.5 7.7C8.2 8.1 7.3 9.2 7.3 10.5C7.3 10.7 7.3 10.9 7.4 11.1C6.6 11.5 6.1 12.3 6.1 13.2C6.1 14.4 7.1 15.3 8.3 15.3H15.7C16.9 15.3 17.9 14.4 17.9 13.2C17.9 12.3 17.4 11.5 16.6 11.1C16.7 10.9 16.7 10.7 16.7 10.5C16.7 9.2 15.8 8.1 14.5 7.7C14.6 7.5 14.6 7.3 14.6 7.1C14.6 5.5 13.5 4.2 12 2.5Z" fill="#FFFDF7"/>' +
+    '<path d="M8.5 15.3L12 22L15.5 15.3H8.5Z" fill="#F6C16C"/>' +
+    '<path d="M9.7 17.4H14.3M10.8 19.5H13.2" stroke="#D99432" stroke-width="1.1" stroke-linecap="round"/>' +
+    "</svg>";
+
+  // 2. 雙口味：左右雙色漸層霜淇淋甜筒
+  const ICE_CONE_DOUBLE_SVG =
+    '<svg class="ice-marker-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">' +
+    '<path d="M12 2.5C10.5 4.2 9.4 5.5 9.4 7.1C9.4 7.3 9.4 7.5 9.5 7.7C8.2 8.1 7.3 9.2 7.3 10.5C7.3 10.7 7.3 10.9 7.4 11.1C6.6 11.5 6.1 12.3 6.1 13.2C6.1 14.4 7.1 15.3 8.3 15.3H12V2.5Z" fill="#FFFDF7"/>' +
+    '<path d="M12 2.5C13.5 4.2 14.6 5.5 14.6 7.1C14.6 7.3 14.6 7.5 14.5 7.7C15.8 8.1 16.7 9.2 16.7 10.5C16.7 10.7 16.7 10.9 16.6 11.1C17.4 11.5 17.9 12.3 17.9 13.2C17.9 14.4 16.9 15.3 15.7 15.3H12V2.5Z" fill="#FDE68A"/>' +
+    '<path d="M8.5 15.3L12 22L15.5 15.3H8.5Z" fill="#F6C16C"/>' +
+    '<path d="M9.7 17.4H14.3M10.8 19.5H13.2" stroke="#C2781A" stroke-width="1.1" stroke-linecap="round"/>' +
+    "</svg>";
+
+  // 3. 特殊造型：圓潤蒙布朗／波浪造型霜淇淋甜筒
+  const ICE_CONE_SPECIAL_SVG =
+    '<svg class="ice-marker-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">' +
+    '<circle cx="12" cy="7.2" r="3.4" fill="#FFFDF7"/>' +
+    '<circle cx="9.2" cy="11.4" r="3.1" fill="#FDE68A"/>' +
+    '<circle cx="14.8" cy="11.4" r="3.1" fill="#FBCFE8"/>' +
+    '<rect x="7.5" y="13.2" width="9" height="2.2" rx="1.1" fill="#FFFDF7"/>' +
     '<path d="M8.5 15.3L12 22L15.5 15.3H8.5Z" fill="#F6C16C"/>' +
     '<path d="M9.7 17.4H14.3M10.8 19.5H13.2" stroke="#D99432" stroke-width="1.1" stroke-linecap="round"/>' +
     "</svg>";
@@ -235,15 +258,73 @@
     '<polygon points="3 11 22 2 13 21 11 13 3 11"></polygon>' +
     "</svg>";
 
-  /** 建立自訂霜淇淋水滴標記圖示（錨點設在底部尖端 [17, 34]） */
-  function createIceMarkerIcon() {
-    return L.divIcon({
-      className: "ice-marker-wrapper",
-      html: `<div class="ice-marker">${ICE_CONE_SVG}</div>`,
-      iconSize: [34, 34],
-      iconAnchor: [17, 34],
-      popupAnchor: [0, -32],
-    });
+  const TYPE_FILTER_LABELS = {
+    ALL: "全部",
+    single: "單口味",
+    double: "雙口味",
+    special: "特殊造型",
+    general: "一般販售",
+  };
+
+  /** 取得門市的標準化官方標籤集合 */
+  function getStoreTagSet(store) {
+    const tags = Array.isArray(store.ice_cream_tags) ? store.ice_cream_tags : [];
+    return new Set(tags.map((t) => String(t).toLowerCase()));
+  }
+
+  /**
+   * 決定門市在地圖上的代表圖標類型（優先凸顯最稀有的特殊造型 -> 雙口味 -> 單口味 -> 一般販售）
+   */
+  function getStoreVisualType(store) {
+    const tags = getStoreTagSet(store);
+    if (tags.has("famiice")) return "special";
+    if (tags.has("twoice")) return "double";
+    if (tags.has("icecream")) return "single";
+    return "general";
+  }
+
+  /**
+   * 判斷門市是否符合使用者選中的霜淇淋類型篩選。
+   * 注意：同時擁有「雙口味 + 特殊造型」的門市，在選「雙口味」或「特殊造型」時都會顯示。
+   */
+  function matchesTypeFilter(store, filterType) {
+    if (!filterType || filterType === "ALL") return true;
+    const tags = getStoreTagSet(store);
+    if (filterType === "single") return tags.has("icecream");
+    if (filterType === "double") return tags.has("twoice");
+    if (filterType === "special") return tags.has("famiice");
+    if (filterType === "general") {
+      return !tags.has("icecream") && !tags.has("twoice") && !tags.has("famiice");
+    }
+    return true;
+  }
+
+  /** 預先快取 4 種霜淇淋類型的 Leaflet divIcon，大幅提升地圖渲染效能 */
+  let cachedMarkerIcons = null;
+  function getMarkerIconByType(visualType) {
+    if (!cachedMarkerIcons) {
+      const specs = {
+        single: { svg: ICE_CONE_SINGLE_SVG, badge: "1" },
+        double: { svg: ICE_CONE_DOUBLE_SVG, badge: "2" },
+        special: { svg: ICE_CONE_SPECIAL_SVG, badge: "★" },
+        general: { svg: ICE_CONE_SINGLE_SVG, badge: "" },
+      };
+      cachedMarkerIcons = {};
+      Object.keys(specs).forEach((key) => {
+        const spec = specs[key];
+        const badgeHtml = spec.badge
+          ? `<span class="ice-marker-badge">${spec.badge}</span>`
+          : "";
+        cachedMarkerIcons[key] = L.divIcon({
+          className: "ice-marker-wrapper",
+          html: `<div class="ice-marker type-${key}">${spec.svg}${badgeHtml}</div>`,
+          iconSize: [34, 34],
+          iconAnchor: [17, 34],
+          popupAnchor: [0, -32],
+        });
+      });
+    }
+    return cachedMarkerIcons[visualType] || cachedMarkerIcons.general;
   }
 
   /** 建立使用者所在位置的藍色圓點圖示 */
@@ -309,10 +390,9 @@
     `;
   }
 
-  /** 將指定門市清單繪製到地圖上；fitBounds 為 true 時自動調整視角包覆全部標記 */
+  /** 將指定門市清單依各店霜淇淋類型繪製專屬圖標；fitBounds 為 true 時自動縮放視角 */
   function renderMarkers(stores, fitBounds) {
     state.markerLayer.clearLayers();
-    const icon = createIceMarkerIcon();
     const validLatLngs = [];
 
     stores.forEach((store) => {
@@ -320,9 +400,13 @@
       const latlng = [store.lat, store.lng];
       validLatLngs.push(latlng);
 
+      // 依門市類型套用對應配色與角標（綠 1 單口味、橘 2 雙口味、紫 ★ 特殊造型、藍 一般）
+      const visualType = getStoreVisualType(store);
       const marker = L.marker(latlng, {
-        icon,
-        title: store.name,
+        icon: getMarkerIconByType(visualType),
+        title: `${store.name}（${store.ice_cream_type || "霜淇淋"}）`,
+        // 特殊造型與雙口味稍微提高層級，重疊時優先露出方便辨識
+        zIndexOffset: visualType === "special" ? 200 : visualType === "double" ? 100 : 0,
       });
 
       // 傳入函式而非靜態字串，確保使用者事後定位完成再點門市時也能即時顯示距離
@@ -339,7 +423,7 @@
     if (fitBounds && validLatLngs.length > 0) {
       const bounds = L.latLngBounds(validLatLngs);
       state.map.fitBounds(bounds, {
-        paddingTopLeft: [24, 130],    // 避開頂部浮動控制列
+        paddingTopLeft: [24, 170],    // 避開頂部三列浮動控制列
         paddingBottomRight: [24, 80], // 避開右下定位鈕
         maxZoom: 15,
       });
@@ -424,34 +508,63 @@
     });
   }
 
+  /** 依目前的「縣市／行政區／附近模式」加上「霜淇淋類型」套用綜合篩選並重繪地圖 */
+  function refreshVisibleStores(fitBounds, notifyEmpty) {
+    let baseStores = [];
+    if (state.selectedCity === NEARBY_MODE_VALUE && state.userLocation) {
+      baseStores = getNearbyStores(
+        state.userLocation.lat,
+        state.userLocation.lng
+      ).stores;
+    } else {
+      const cityStores = state.stores.filter((s) => s.city === state.selectedCity);
+      baseStores =
+        state.selectedDistrict === "ALL"
+          ? cityStores
+          : cityStores.filter((s) => s.district === state.selectedDistrict);
+    }
+
+    state.filteredStores = baseStores.filter((s) =>
+      matchesTypeFilter(s, state.selectedType)
+    );
+    renderMarkers(state.filteredStores, fitBounds);
+
+    if (notifyEmpty && state.filteredStores.length === 0 && state.selectedType !== "ALL") {
+      const label = TYPE_FILTER_LABELS[state.selectedType] || state.selectedType;
+      showToast(`此範圍目前沒有「${label}」門市，可點「全部」查看其他霜淇淋店。`, {
+        type: "info",
+        duration: 4000,
+      });
+    }
+  }
+
   /** 切換縣市並重設行政區為全區 */
   function applyCityFilter(city, fitBounds) {
     state.selectedCity = city;
     state.selectedDistrict = "ALL";
     els.citySelect.value = city;
     populateDistrictSelectForCity(city);
-
-    if (city === NEARBY_MODE_VALUE && state.userLocation) {
-      const nearby = getNearbyStores(state.userLocation.lat, state.userLocation.lng);
-      state.filteredStores = nearby.stores;
-      renderMarkers(state.filteredStores, fitBounds);
-      return;
-    }
-
-    state.filteredStores = state.stores.filter((s) => s.city === city);
-    renderMarkers(state.filteredStores, fitBounds);
+    refreshVisibleStores(fitBounds, false);
   }
 
   /** 套用目前縣市內的行政區篩選並重新繪製標記 */
   function applyDistrictFilter(district, fitBounds) {
     state.selectedDistrict = district;
-    const cityStores = state.stores.filter((s) => s.city === state.selectedCity);
-    if (district === "ALL") {
-      state.filteredStores = cityStores;
-    } else {
-      state.filteredStores = cityStores.filter((s) => s.district === district);
+    refreshVisibleStores(fitBounds, true);
+  }
+
+  /** 套用霜淇淋類型篩選並更新按鈕選中外觀 */
+  function applyTypeFilter(filterType) {
+    state.selectedType = filterType;
+    if (els.typeFilterRow) {
+      els.typeFilterRow.querySelectorAll(".type-pill").forEach((btn) => {
+        const active = btn.dataset.type === filterType;
+        btn.classList.toggle("is-active", active);
+        btn.setAttribute("aria-pressed", active ? "true" : "false");
+      });
     }
-    renderMarkers(state.filteredStores, fitBounds);
+    // 切換類型時維持目前地圖視角不亂跳，直接篩選眼前看到的門市
+    refreshVisibleStores(false, true);
   }
 
   // ============================================================================
@@ -510,15 +623,14 @@
       interactive: false,
     }).addTo(state.userLayer);
 
-    // 跨全台灣自動切換為「我的附近門市」模式（不需手動切換縣市，跨縣市邊界也完全看得到）
+    // 跨全台灣自動切換為「我的附近門市」模式（同時保留使用者目前的口味類型篩選）
     const nearby = getNearbyStores(lat, lng);
     populateCitySelect(true);
     state.selectedCity = NEARBY_MODE_VALUE;
     state.selectedDistrict = "ALL";
     els.citySelect.value = NEARBY_MODE_VALUE;
     populateDistrictSelectForCity(NEARBY_MODE_VALUE);
-    state.filteredStores = nearby.stores;
-    renderMarkers(state.filteredStores, false);
+    refreshVisibleStores(false, false);
 
     state.map.flyTo([lat, lng], 15, {
       animate: true,
@@ -631,6 +743,15 @@
     els.districtSelect.addEventListener("change", (evt) => {
       applyDistrictFilter(evt.target.value, true);
     });
+
+    // 綁定霜淇淋類型篩選按鈕列（事件委派）
+    if (els.typeFilterRow) {
+      els.typeFilterRow.addEventListener("click", (evt) => {
+        const pill = evt.target.closest(".type-pill");
+        if (!pill || !pill.dataset.type) return;
+        applyTypeFilter(pill.dataset.type);
+      });
+    }
 
     els.resetViewBtn.addEventListener("click", () => {
       renderMarkers(state.filteredStores, true);

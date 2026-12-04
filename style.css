@@ -217,11 +217,121 @@ body {
 }
 
 /* ==========================================================================
+   霜淇淋類型篩選列（兼作地圖圖標顏色圖例）
+   ========================================================================== */
+.type-filter-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  padding-bottom: 1px;
+}
+
+.type-filter-row::-webkit-scrollbar {
+  display: none;
+}
+
+.type-pill {
+  flex-shrink: 0;
+  height: 30px;
+  padding: 0 10px;
+  border: 1px solid rgba(16, 42, 32, 0.16);
+  border-radius: var(--radius-pill);
+  background: var(--surface-solid);
+  color: var(--text-primary);
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease, transform 0.1s ease;
+}
+
+.type-pill:hover {
+  background: #f3f7f5;
+}
+
+.type-pill:active {
+  transform: scale(0.96);
+}
+
+/* 選中狀態：依不同類型套用對應主題底色 */
+.type-pill.is-active[data-type="ALL"] {
+  background: #1a2421;
+  border-color: #1a2421;
+  color: #ffffff;
+}
+
+.type-pill.is-active[data-type="single"] {
+  background: #00893d;
+  border-color: #00893d;
+  color: #ffffff;
+}
+
+.type-pill.is-active[data-type="double"] {
+  background: #ea580c;
+  border-color: #ea580c;
+  color: #ffffff;
+}
+
+.type-pill.is-active[data-type="special"] {
+  background: #7c3aed;
+  border-color: #7c3aed;
+  color: #ffffff;
+}
+
+.type-pill.is-active[data-type="general"] {
+  background: #0072ce;
+  border-color: #0072ce;
+  color: #ffffff;
+}
+
+/* 篩選按鈕上的圓形圖例徽章（與地圖水滴標記顏色／字元完全對應） */
+.pill-dot {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: 800;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.dot-single {
+  background: #00893d;
+}
+
+.dot-double {
+  background: #ea580c;
+}
+
+.dot-special {
+  background: #7c3aed;
+}
+
+.dot-general {
+  background: #0072ce;
+}
+
+/* 選中時反白徽章框線，保持清晰對比 */
+.type-pill.is-active .pill-dot {
+  background: rgba(255, 255, 255, 0.25);
+  border: 1px solid rgba(255, 255, 255, 0.7);
+}
+
+/* ==========================================================================
    手動點地圖定位提示橫幅（GPS 受限時的備援互動指引）
    ========================================================================== */
 .manual-pin-banner {
   position: fixed;
-  top: 126px;
+  top: 168px;
   left: 50%;
   transform: translateX(-50%);
   z-index: 1001;
@@ -316,13 +426,30 @@ body {
   height: 34px;
   border-radius: 50% 50% 50% 0;
   transform: rotate(-45deg);
-  background: linear-gradient(145deg, var(--fm-green) 0%, var(--fm-blue) 100%);
+  background: linear-gradient(145deg, #00893d 0%, #00a84b 100%);
   border: 2.5px solid #ffffff;
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
   display: flex;
   align-items: center;
   justify-content: center;
   transition: transform 0.15s ease;
+}
+
+/* 四種霜淇淋店型專屬配色，不需點擊即可一眼分辨 */
+.ice-marker.type-single {
+  background: linear-gradient(145deg, #00893d 0%, #00a84b 100%); /* 綠：單口味 */
+}
+
+.ice-marker.type-double {
+  background: linear-gradient(145deg, #ea580c 0%, #f97316 100%); /* 橘：雙口味 */
+}
+
+.ice-marker.type-special {
+  background: linear-gradient(145deg, #6d28d9 0%, #9333ea 100%); /* 紫：特殊造型 */
+}
+
+.ice-marker.type-general {
+  background: linear-gradient(145deg, #0072ce 0%, #0ea5e9 100%); /* 藍：一般販售 */
 }
 
 .ice-marker:hover {
@@ -334,6 +461,44 @@ body {
   display: block;
   width: 20px;
   height: 20px;
+}
+
+/* 水滴右上角的圓形類型角標（1=單口味、2=雙口味、★=特殊造型） */
+.ice-marker-badge {
+  position: absolute;
+  top: -7px;
+  right: -7px;
+  width: 17px;
+  height: 17px;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #1a2421;
+  border: 1.5px solid rgba(0, 0, 0, 0.18);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.25);
+  font-size: 10px;
+  font-weight: 800;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform: rotate(45deg);
+  pointer-events: none;
+}
+
+.ice-marker.type-single .ice-marker-badge {
+  color: #007232;
+  border-color: #00893d;
+}
+
+.ice-marker.type-double .ice-marker-badge {
+  color: #c2410c;
+  border-color: #ea580c;
+}
+
+.ice-marker.type-special .ice-marker-badge {
+  background: #fef08a;
+  color: #6d28d9;
+  border-color: #7c3aed;
 }
 
 .user-dot-wrapper {
@@ -606,7 +771,7 @@ body {
   }
 
   .manual-pin-banner {
-    top: 118px;
+    top: 158px;
     border-radius: 12px;
     font-size: 12px;
   }

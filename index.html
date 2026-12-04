@@ -66,6 +66,29 @@
           <span class="icon-btn-label">全覽</span>
         </button>
       </div>
+
+      <!-- 霜淇淋類型快速篩選列（同時兼作地圖圖標顏色圖例，一鍵切換） -->
+      <div id="typeFilterRow" class="type-filter-row" role="group" aria-label="篩選霜淇淋類型">
+        <button type="button" class="type-pill is-active" data-type="ALL" aria-pressed="true">
+          <span>全部</span>
+        </button>
+        <button type="button" class="type-pill" data-type="single" aria-pressed="false">
+          <span class="pill-dot dot-single" aria-hidden="true">1</span>
+          <span>單口味</span>
+        </button>
+        <button type="button" class="type-pill" data-type="double" aria-pressed="false">
+          <span class="pill-dot dot-double" aria-hidden="true">2</span>
+          <span>雙口味</span>
+        </button>
+        <button type="button" class="type-pill" data-type="special" aria-pressed="false">
+          <span class="pill-dot dot-special" aria-hidden="true">★</span>
+          <span>特殊造型</span>
+        </button>
+        <button type="button" class="type-pill" data-type="general" aria-pressed="false">
+          <span class="pill-dot dot-general" aria-hidden="true"></span>
+          <span>一般</span>
+        </button>
+      </div>
     </header>
 
     <!-- 手動點地圖定位模式提示條：當本機開啟或 GPS 被拒權時，讓使用者直接點地圖設位置 -->
