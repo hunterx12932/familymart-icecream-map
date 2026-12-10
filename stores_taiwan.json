@@ -404,31 +404,31 @@
   },
   "city_counts": {
     "基隆市": 30,
-    "台北市": 322,
-    "新北市": 430,
-    "桃園市": 184,
+    "台北市": 327,
+    "新北市": 439,
+    "桃園市": 187,
     "新竹市": 52,
     "新竹縣": 62,
     "苗栗縣": 51,
-    "台中市": 341,
-    "彰化縣": 90,
-    "南投縣": 51,
-    "雲林縣": 56,
+    "台中市": 352,
+    "彰化縣": 93,
+    "南投縣": 52,
+    "雲林縣": 57,
     "嘉義市": 21,
-    "嘉義縣": 33,
+    "嘉義縣": 34,
     "台南市": 156,
     "高雄市": 210,
     "屏東縣": 61,
-    "宜蘭縣": 42,
-    "花蓮縣": 28,
+    "宜蘭縣": 47,
+    "花蓮縣": 30,
     "台東縣": 17,
-    "澎湖縣": 22,
+    "澎湖縣": 23,
     "金門縣": 9,
     "連江縣": 4
   },
-  "updated_at": "2026-12-02T22:53:33+08:00",
-  "total_stores_scanned": 4548,
-  "ice_cream_store_count": 2272,
+  "updated_at": "2026-12-10T18:12:53+08:00",
+  "total_stores_scanned": 4547,
+  "ice_cream_store_count": 2314,
   "district_counts": {
     "基隆市/仁愛區": 5,
     "基隆市/信義區": 3,
@@ -440,18 +440,18 @@
     "台北市/中正區": 30,
     "台北市/大同區": 11,
     "台北市/中山區": 44,
-    "台北市/松山區": 28,
-    "台北市/大安區": 42,
+    "台北市/松山區": 29,
+    "台北市/大安區": 43,
     "台北市/萬華區": 18,
-    "台北市/信義區": 28,
+    "台北市/信義區": 29,
     "台北市/士林區": 29,
-    "台北市/北投區": 21,
-    "台北市/內湖區": 28,
+    "台北市/北投區": 22,
+    "台北市/內湖區": 29,
     "台北市/南港區": 14,
     "台北市/文山區": 29,
     "新北市/萬里區": 2,
     "新北市/板橋區": 60,
-    "新北市/汐止區": 25,
+    "新北市/汐止區": 27,
     "新北市/深坑區": 3,
     "新北市/石碇區": 1,
     "新北市/瑞芳區": 4,
@@ -460,12 +460,12 @@
     "新北市/烏來區": 1,
     "新北市/永和區": 22,
     "新北市/中和區": 49,
-    "新北市/土城區": 18,
+    "新北市/土城區": 19,
     "新北市/三峽區": 10,
-    "新北市/樹林區": 13,
+    "新北市/樹林區": 14,
     "新北市/鶯歌區": 11,
-    "新北市/三重區": 34,
-    "新北市/新莊區": 38,
+    "新北市/三重區": 37,
+    "新北市/新莊區": 40,
     "新北市/泰山區": 8,
     "新北市/林口區": 17,
     "新北市/蘆洲區": 21,
@@ -474,15 +474,15 @@
     "新北市/淡水區": 33,
     "新北市/三芝區": 1,
     "新北市/石門區": 2,
-    "桃園市/中壢區": 38,
+    "桃園市/中壢區": 39,
     "桃園市/平鎮區": 16,
-    "桃園市/龍潭區": 10,
+    "桃園市/龍潭區": 11,
     "桃園市/楊梅區": 15,
     "桃園市/新屋區": 4,
     "桃園市/觀音區": 3,
     "桃園市/桃園區": 43,
     "桃園市/龜山區": 13,
-    "桃園市/八德區": 13,
+    "桃園市/八德區": 14,
     "桃園市/大溪區": 5,
     "桃園市/大園區": 6,
     "桃園市/蘆竹區": 18,
@@ -518,16 +518,16 @@
     "苗栗縣/卓蘭鎮": 1,
     "台中市/中區": 8,
     "台中市/東區": 15,
-    "台中市/南區": 20,
-    "台中市/西區": 10,
-    "台中市/北區": 26,
-    "台中市/北屯區": 34,
-    "台中市/西屯區": 35,
-    "台中市/南屯區": 25,
+    "台中市/南區": 21,
+    "台中市/西區": 12,
+    "台中市/北區": 28,
+    "台中市/北屯區": 35,
+    "台中市/西屯區": 37,
+    "台中市/南屯區": 26,
     "台中市/太平區": 23,
-    "台中市/大里區": 21,
+    "台中市/大里區": 22,
     "台中市/霧峰區": 7,
-    "台中市/烏日區": 8,
+    "台中市/烏日區": 9,
     "台中市/豐原區": 17,
     "台中市/后里區": 6,
     "台中市/石岡區": 3,
@@ -545,7 +545,7 @@
     "台中市/大甲區": 6,
     "台中市/外埔區": 1,
     "台中市/大安區": 1,
-    "彰化縣/彰化市": 24,
+    "彰化縣/彰化市": 26,
     "彰化縣/芬園鄉": 1,
     "彰化縣/花壇鄉": 2,
     "彰化縣/秀水鄉": 2,
@@ -554,7 +554,7 @@
     "彰化縣/線西鄉": 1,
     "彰化縣/和美鎮": 6,
     "彰化縣/伸港鄉": 2,
-    "彰化縣/員林市": 14,
+    "彰化縣/員林市": 15,
     "彰化縣/社頭鄉": 3,
     "彰化縣/永靖鄉": 3,
     "彰化縣/埔心鄉": 1,
@@ -572,7 +572,7 @@
     "南投縣/中寮鄉": 2,
     "南投縣/草屯鎮": 10,
     "南投縣/國姓鄉": 2,
-    "南投縣/埔里鎮": 10,
+    "南投縣/埔里鎮": 11,
     "南投縣/仁愛鄉": 2,
     "南投縣/名間鄉": 3,
     "南投縣/水里鄉": 1,
@@ -580,7 +580,7 @@
     "南投縣/竹山鎮": 6,
     "南投縣/鹿谷鄉": 3,
     "雲林縣/斗南鎮": 4,
-    "雲林縣/虎尾鎮": 10,
+    "雲林縣/虎尾鎮": 11,
     "雲林縣/土庫鎮": 2,
     "雲林縣/褒忠鄉": 1,
     "雲林縣/東勢鄉": 1,
@@ -608,7 +608,7 @@
     "嘉義縣/新港鄉": 2,
     "嘉義縣/民雄鄉": 6,
     "嘉義縣/大林鎮": 4,
-    "嘉義縣/布袋鎮": 1,
+    "嘉義縣/布袋鎮": 2,
     "台南市/中西區": 6,
     "台南市/東區": 15,
     "台南市/南區": 13,
@@ -690,16 +690,16 @@
     "屏東縣/恆春鎮": 4,
     "宜蘭縣/宜蘭市": 12,
     "宜蘭縣/頭城鎮": 3,
-    "宜蘭縣/礁溪鄉": 4,
-    "宜蘭縣/壯圍鄉": 3,
+    "宜蘭縣/礁溪鄉": 5,
+    "宜蘭縣/壯圍鄉": 4,
     "宜蘭縣/員山鄉": 3,
-    "宜蘭縣/羅東鎮": 4,
+    "宜蘭縣/羅東鎮": 5,
     "宜蘭縣/三星鄉": 1,
     "宜蘭縣/五結鄉": 5,
-    "宜蘭縣/冬山鄉": 4,
+    "宜蘭縣/冬山鄉": 6,
     "宜蘭縣/蘇澳鎮": 3,
     "花蓮縣/花蓮市": 10,
-    "花蓮縣/新城鄉": 5,
+    "花蓮縣/新城鄉": 7,
     "花蓮縣/吉安鄉": 6,
     "花蓮縣/壽豐鄉": 3,
     "花蓮縣/光復鄉": 1,
@@ -713,7 +713,7 @@
     "台東縣/東河鄉": 1,
     "台東縣/成功鎮": 1,
     "台東縣/長濱鄉": 1,
-    "澎湖縣/馬公市": 16,
+    "澎湖縣/馬公市": 17,
     "澎湖縣/西嶼鄉": 1,
     "澎湖縣/望安鄉": 1,
     "澎湖縣/七美鄉": 1,
@@ -987,10 +987,9 @@
       "lat": 25.138351,
       "lng": 121.750868,
       "phone": "02-24282389",
-      "ice_cream_type": "單口味",
+      "ice_cream_type": "有販售（官網未細分口味類型）",
       "ice_cream_tags": [
-        "ice",
-        "icecream"
+        "ice"
       ]
     },
     {
@@ -1950,8 +1949,9 @@
       "lat": 25.050123,
       "lng": 121.519855,
       "phone": "02-25509755",
-      "ice_cream_type": "特殊造型",
+      "ice_cream_type": "雙口味、特殊造型",
       "ice_cream_tags": [
+        "twoice",
         "famiice"
       ]
     },
@@ -2274,24 +2274,6 @@
       "ice_cream_tags": [
         "ice",
         "icecream"
-      ]
-    },
-    {
-      "store_id": "021268",
-      "service_id": "61268",
-      "name": "全家中山捷運站店",
-      "city": "台北市",
-      "district": "中山區",
-      "postal_code": "104",
-      "road": "南京西路",
-      "address": "台北市大同區南京西路１６號Ｂ１",
-      "address_normalized": "台北市大同區南京西路16號B1",
-      "lat": 25.052442,
-      "lng": 121.520266,
-      "phone": "02-25507063",
-      "ice_cream_type": "有販售（官網未細分口味類型）",
-      "ice_cream_tags": [
-        "ice"
       ]
     },
     {
@@ -2764,6 +2746,24 @@
       ]
     },
     {
+      "store_id": "025891",
+      "service_id": "57201",
+      "name": "全家民佳店",
+      "city": "台北市",
+      "district": "中山區",
+      "postal_code": "104",
+      "road": "民生東路二段",
+      "address": "台北市中山區民生東路二段１５５號１樓",
+      "address_normalized": "台北市中山區民生東路二段155號1樓",
+      "lat": 25.058134,
+      "lng": 121.535821,
+      "phone": "02-25038763",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "twoice"
+      ]
+    },
+    {
       "store_id": "025900",
       "service_id": "14417",
       "name": "全家民族店",
@@ -2795,9 +2795,10 @@
       "lat": 25.060015,
       "lng": 121.525412,
       "phone": "02-25684923",
-      "ice_cream_type": "有販售（官網未細分口味類型）",
+      "ice_cream_type": "單口味",
       "ice_cream_tags": [
-        "ice"
+        "ice",
+        "icecream"
       ]
     },
     {
@@ -3419,6 +3420,24 @@
       "ice_cream_tags": [
         "ice",
         "icecream"
+      ]
+    },
+    {
+      "store_id": "026238",
+      "service_id": "14193",
+      "name": "全家復盛店",
+      "city": "台北市",
+      "district": "松山區",
+      "postal_code": "105",
+      "road": "八德路四段",
+      "address": "台北市松山區八德路四段４０號．４２號",
+      "address_normalized": "台北市松山區八德路四段40號．42號",
+      "lat": 25.048254,
+      "lng": 121.559211,
+      "phone": "02-27619127",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "twoice"
       ]
     },
     {
@@ -4057,6 +4076,24 @@
       ]
     },
     {
+      "store_id": "025855",
+      "service_id": "51421",
+      "name": "全家吉泰店",
+      "city": "台北市",
+      "district": "大安區",
+      "postal_code": "106",
+      "road": "仁愛路四段",
+      "address": "台北市大安區仁愛路四段３００巷１１之１號",
+      "address_normalized": "台北市大安區仁愛路四段300巷11之1號",
+      "lat": 25.037051,
+      "lng": 121.554598,
+      "phone": "02-27001566",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "twoice"
+      ]
+    },
+    {
       "store_id": "025912",
       "service_id": "15882",
       "name": "全家敦新店",
@@ -4630,10 +4667,9 @@
       "lat": 25.020367,
       "lng": 121.569823,
       "phone": "02-25475096",
-      "ice_cream_type": "雙口味",
+      "ice_cream_type": "有販售（官網未細分口味類型）",
       "ice_cream_tags": [
-        "ice",
-        "twoice"
+        "ice"
       ]
     },
     {
@@ -4915,6 +4951,24 @@
       "ice_cream_tags": [
         "twoice",
         "famiice"
+      ]
+    },
+    {
+      "store_id": "024988",
+      "service_id": "56145",
+      "name": "全家新安興店",
+      "city": "台北市",
+      "district": "信義區",
+      "postal_code": "110",
+      "road": "松仁路",
+      "address": "台北市信義區松仁路２４０巷２號",
+      "address_normalized": "台北市信義區松仁路240巷2號",
+      "lat": 25.024843,
+      "lng": 121.569154,
+      "phone": "02-27204938",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "icecream"
       ]
     },
     {
@@ -5477,9 +5531,10 @@
       "lat": 25.085188,
       "lng": 121.517764,
       "phone": "02-28804266",
-      "ice_cream_type": "有販售（官網未細分口味類型）",
+      "ice_cream_type": "雙口味",
       "ice_cream_tags": [
-        "ice"
+        "ice",
+        "twoice"
       ]
     },
     {
@@ -5954,6 +6009,24 @@
       ]
     },
     {
+      "store_id": "025496",
+      "service_id": "10833",
+      "name": "全家文化店",
+      "city": "台北市",
+      "district": "北投區",
+      "postal_code": "112",
+      "road": "中央北路二段",
+      "address": "台北市北投區中央北路二段９７號、９９號１樓",
+      "address_normalized": "台北市北投區中央北路二段97號、99號1樓",
+      "lat": 25.13678,
+      "lng": 121.495075,
+      "phone": "02-28976316",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "icecream"
+      ]
+    },
+    {
       "store_id": "025986",
       "service_id": "65986",
       "name": "全家捷心店",
@@ -6324,6 +6397,24 @@
       ]
     },
     {
+      "store_id": "024960",
+      "service_id": "16748",
+      "name": "全家精英店",
+      "city": "台北市",
+      "district": "內湖區",
+      "postal_code": "114",
+      "road": "堤頂大道二段",
+      "address": "台北市內湖區堤頂大道二段２４１號壹樓",
+      "address_normalized": "台北市內湖區堤頂大道二段241號壹樓",
+      "lat": 25.07824,
+      "lng": 121.566762,
+      "phone": "02-26579148",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "twoice"
+      ]
+    },
+    {
       "store_id": "025060",
       "service_id": "18938",
       "name": "全家護校店",
@@ -6378,24 +6469,6 @@
       "ice_cream_tags": [
         "ice",
         "icecream"
-      ]
-    },
-    {
-      "store_id": "025489",
-      "service_id": "62836",
-      "name": "全家台塑店",
-      "city": "台北市",
-      "district": "內湖區",
-      "postal_code": "114",
-      "road": "南京東路六段",
-      "address": "台北市內湖區南京東路六段３７０號",
-      "address_normalized": "台北市內湖區南京東路六段370號",
-      "lat": 25.059301,
-      "lng": 121.586806,
-      "phone": "02-27940810",
-      "ice_cream_type": "雙口味",
-      "ice_cream_tags": [
-        "twoice"
       ]
     },
     {
@@ -6489,6 +6562,24 @@
       "ice_cream_type": "雙口味",
       "ice_cream_tags": [
         "ice",
+        "twoice"
+      ]
+    },
+    {
+      "store_id": "026438",
+      "service_id": "66438",
+      "name": "全家新東安店",
+      "city": "台北市",
+      "district": "內湖區",
+      "postal_code": "114",
+      "road": "東湖路",
+      "address": "台北市內湖區東湖路１２２號１樓",
+      "address_normalized": "台北市內湖區東湖路122號1樓",
+      "lat": 25.068134,
+      "lng": 121.61625,
+      "phone": "02-26308608",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
         "twoice"
       ]
     },
@@ -6861,10 +6952,10 @@
       "lat": 25.001671,
       "lng": 121.552696,
       "phone": "02-86635963",
-      "ice_cream_type": "單口味",
+      "ice_cream_type": "雙口味",
       "ice_cream_tags": [
         "ice",
-        "icecream"
+        "twoice"
       ]
     },
     {
@@ -7163,8 +7254,9 @@
       "lat": 24.982112,
       "lng": 121.562918,
       "phone": "02-22343591",
-      "ice_cream_type": "特殊造型",
+      "ice_cream_type": "雙口味、特殊造型",
       "ice_cream_tags": [
+        "twoice",
         "famiice"
       ]
     },
@@ -8580,6 +8672,24 @@
       ]
     },
     {
+      "store_id": "019784",
+      "service_id": "10475",
+      "name": "全家汐止大同店",
+      "city": "新北市",
+      "district": "汐止區",
+      "postal_code": "221",
+      "road": "大同路三段",
+      "address": "新北市汐止區大同路三段２６９，２７１號",
+      "address_normalized": "新北市汐止區大同路三段269，271號",
+      "lat": 25.075776,
+      "lng": 121.673745,
+      "phone": "02-86486545",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "twoice"
+      ]
+    },
+    {
       "store_id": "020924",
       "service_id": "60924",
       "name": "全家汐止橫科店",
@@ -8971,6 +9081,24 @@
       "ice_cream_type": "單口味",
       "ice_cream_tags": [
         "icecream"
+      ]
+    },
+    {
+      "store_id": "026502",
+      "service_id": "50487",
+      "name": "全家汐止長虹店",
+      "city": "新北市",
+      "district": "汐止區",
+      "postal_code": "221",
+      "road": "福德二路",
+      "address": "新北市汐止區福德二路８１－１號",
+      "address_normalized": "新北市汐止區福德二路81-1號",
+      "lat": 25.065912,
+      "lng": 121.633941,
+      "phone": "02-26948906",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "twoice"
       ]
     },
     {
@@ -9904,7 +10032,7 @@
       ]
     },
     {
-      "store_id": "026491",
+      "store_id": "026571",
       "service_id": "55747",
       "name": "全家新店正民店",
       "city": "新北市",
@@ -10390,25 +10518,6 @@
       "ice_cream_tags": [
         "ice",
         "icecream"
-      ]
-    },
-    {
-      "store_id": "016030",
-      "service_id": "12894",
-      "name": "全家中和環球店",
-      "city": "新北市",
-      "district": "中和區",
-      "postal_code": "235",
-      "road": "中山路三段",
-      "address": "新北市中和區中山路三段１２０之１１號",
-      "address_normalized": "新北市中和區中山路三段120之11號",
-      "lat": 25.008954,
-      "lng": 121.474488,
-      "phone": "02-32349461",
-      "ice_cream_type": "雙口味、特殊造型",
-      "ice_cream_tags": [
-        "twoice",
-        "famiice"
       ]
     },
     {
@@ -11291,6 +11400,25 @@
       ]
     },
     {
+      "store_id": "026541",
+      "service_id": "12894",
+      "name": "全家中和環球店",
+      "city": "新北市",
+      "district": "中和區",
+      "postal_code": "235",
+      "road": "中山路三段",
+      "address": "新北市中和區中山路三段１２０之１１號",
+      "address_normalized": "新北市中和區中山路三段120之11號",
+      "lat": 25.008954,
+      "lng": 121.474488,
+      "phone": "02-32349461",
+      "ice_cream_type": "雙口味、特殊造型",
+      "ice_cream_tags": [
+        "twoice",
+        "famiice"
+      ]
+    },
+    {
       "store_id": "017799",
       "service_id": "50269",
       "name": "全家土城頂埔店",
@@ -11527,6 +11655,24 @@
       "lat": 24.973226,
       "lng": 121.458695,
       "phone": "02-82733720",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "twoice"
+      ]
+    },
+    {
+      "store_id": "024662",
+      "service_id": "54252",
+      "name": "全家土城頂運店",
+      "city": "新北市",
+      "district": "土城區",
+      "postal_code": "236",
+      "road": "中央路四段",
+      "address": "新北市土城區中央路四段７０號１樓",
+      "address_normalized": "新北市土城區中央路四段70號1樓",
+      "lat": 24.95994,
+      "lng": 121.419283,
+      "phone": "02-22671054",
       "ice_cream_type": "雙口味",
       "ice_cream_tags": [
         "twoice"
@@ -12040,6 +12186,24 @@
       ]
     },
     {
+      "store_id": "026298",
+      "service_id": "66298",
+      "name": "全家樹林千富店",
+      "city": "新北市",
+      "district": "樹林區",
+      "postal_code": "238",
+      "road": "千歲街",
+      "address": "新北市樹林區千歲街２６號１樓",
+      "address_normalized": "新北市樹林區千歲街26號1樓",
+      "lat": 24.996019,
+      "lng": 121.425323,
+      "phone": "02-26842493",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "icecream"
+      ]
+    },
+    {
       "store_id": "026427",
       "service_id": "19747",
       "name": "全家樹林學園店",
@@ -12257,9 +12421,9 @@
       "lat": 24.954016,
       "lng": 121.355475,
       "phone": "02-26771961",
-      "ice_cream_type": "單口味",
+      "ice_cream_type": "雙口味",
       "ice_cream_tags": [
-        "icecream"
+        "twoice"
       ]
     },
     {
@@ -12679,6 +12843,24 @@
       ]
     },
     {
+      "store_id": "024755",
+      "service_id": "16671",
+      "name": "全家三重龍門店",
+      "city": "新北市",
+      "district": "三重區",
+      "postal_code": "241",
+      "road": "龍門路",
+      "address": "新北市三重區龍門路２７６號",
+      "address_normalized": "新北市三重區龍門路276號",
+      "lat": 25.074173,
+      "lng": 121.501744,
+      "phone": "02-29723089",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "twoice"
+      ]
+    },
+    {
       "store_id": "025070",
       "service_id": "65070",
       "name": "全家三重永春店",
@@ -12792,6 +12974,24 @@
       ]
     },
     {
+      "store_id": "026058",
+      "service_id": "60360",
+      "name": "全家三重陽光店",
+      "city": "新北市",
+      "district": "三重區",
+      "postal_code": "241",
+      "road": "三陽路",
+      "address": "新北市三重區三陽路１１０號１樓",
+      "address_normalized": "新北市三重區三陽路110號1樓",
+      "lat": 25.058752,
+      "lng": 121.483222,
+      "phone": "02-29717002",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "twoice"
+      ]
+    },
+    {
       "store_id": "026123",
       "service_id": "59209",
       "name": "全家三重金陽店",
@@ -12827,6 +13027,24 @@
       "ice_cream_tags": [
         "ice",
         "icecream"
+      ]
+    },
+    {
+      "store_id": "026219",
+      "service_id": "11359",
+      "name": "全家三重重仁店",
+      "city": "新北市",
+      "district": "三重區",
+      "postal_code": "241",
+      "road": "重陽路三段",
+      "address": "新北市三重區重陽路三段５巷３０號",
+      "address_normalized": "新北市三重區重陽路三段5巷30號",
+      "lat": 25.065315,
+      "lng": 121.491398,
+      "phone": "02-89883651",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "twoice"
       ]
     },
     {
@@ -13163,10 +13381,10 @@
       "lat": 25.052677,
       "lng": 121.444391,
       "phone": "02-29906231",
-      "ice_cream_type": "單口味",
+      "ice_cream_type": "雙口味",
       "ice_cream_tags": [
         "ice",
-        "icecream"
+        "twoice"
       ]
     },
     {
@@ -13415,6 +13633,24 @@
       ]
     },
     {
+      "store_id": "024307",
+      "service_id": "10514",
+      "name": "全家新莊昌平店",
+      "city": "新北市",
+      "district": "新莊區",
+      "postal_code": "242",
+      "road": "昌平街",
+      "address": "新北市新莊區昌平街５０號",
+      "address_normalized": "新北市新莊區昌平街50號",
+      "lat": 25.053569,
+      "lng": 121.454736,
+      "phone": "02-29906374",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "icecream"
+      ]
+    },
+    {
       "store_id": "024385",
       "service_id": "64385",
       "name": "全家新莊福美店",
@@ -13540,6 +13776,24 @@
       "lat": 25.048435,
       "lng": 121.458263,
       "phone": "02-29962848",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "twoice"
+      ]
+    },
+    {
+      "store_id": "025262",
+      "service_id": "65262",
+      "name": "全家新莊新庄店",
+      "city": "新北市",
+      "district": "新莊區",
+      "postal_code": "242",
+      "road": "中正路",
+      "address": "新北市新莊區中正路１９７號１、２樓",
+      "address_normalized": "新北市新莊區中正路197號1、2樓",
+      "lat": 25.035864,
+      "lng": 121.452903,
+      "phone": "02-29901482",
       "ice_cream_type": "雙口味",
       "ice_cream_tags": [
         "twoice"
@@ -14106,25 +14360,6 @@
       ]
     },
     {
-      "store_id": "017112",
-      "service_id": "19749",
-      "name": "全家蘆洲長興店",
-      "city": "新北市",
-      "district": "蘆洲區",
-      "postal_code": "247",
-      "road": "長安街",
-      "address": "新北市蘆洲區長安街１６８號１樓",
-      "address_normalized": "新北市蘆洲區長安街168號1樓",
-      "lat": 25.083184,
-      "lng": 121.459253,
-      "phone": "02-28481192",
-      "ice_cream_type": "單口味",
-      "ice_cream_tags": [
-        "ice",
-        "icecream"
-      ]
-    },
-    {
       "store_id": "017770",
       "service_id": "57770",
       "name": "全家蘆洲安宅店",
@@ -14475,6 +14710,25 @@
       "ice_cream_tags": [
         "ice",
         "twoice"
+      ]
+    },
+    {
+      "store_id": "026499",
+      "service_id": "19749",
+      "name": "全家蘆洲長興店",
+      "city": "新北市",
+      "district": "蘆洲區",
+      "postal_code": "247",
+      "road": "長安街",
+      "address": "新北市蘆洲區長安街１６８號１樓",
+      "address_normalized": "新北市蘆洲區長安街168號1樓",
+      "lat": 25.083184,
+      "lng": 121.459253,
+      "phone": "02-28481192",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
       ]
     },
     {
@@ -15753,10 +16007,9 @@
       "lat": 24.947671,
       "lng": 121.225409,
       "phone": "03-4670906",
-      "ice_cream_type": "單口味",
+      "ice_cream_type": "有販售（官網未細分口味類型）",
       "ice_cream_tags": [
-        "ice",
-        "icecream"
+        "ice"
       ]
     },
     {
@@ -15976,10 +16229,10 @@
       "lat": 24.967272,
       "lng": 121.262694,
       "phone": "03-4358772",
-      "ice_cream_type": "單口味",
+      "ice_cream_type": "雙口味",
       "ice_cream_tags": [
         "ice",
-        "icecream"
+        "twoice"
       ]
     },
     {
@@ -16111,6 +16364,24 @@
       "ice_cream_type": "單口味",
       "ice_cream_tags": [
         "icecream"
+      ]
+    },
+    {
+      "store_id": "026395",
+      "service_id": "66395",
+      "name": "全家中壢新龍園店",
+      "city": "桃園市",
+      "district": "中壢區",
+      "postal_code": "320",
+      "road": "中園路",
+      "address": "桃園市中壢區中園路３９號",
+      "address_normalized": "桃園市中壢區中園路39號",
+      "lat": 24.96558,
+      "lng": 121.236439,
+      "phone": "03-4200964",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "twoice"
       ]
     },
     {
@@ -16537,10 +16808,10 @@
       "lat": 24.858114,
       "lng": 121.217579,
       "phone": "03-4093505",
-      "ice_cream_type": "單口味",
+      "ice_cream_type": "雙口味",
       "ice_cream_tags": [
         "ice",
-        "icecream"
+        "twoice"
       ]
     },
     {
@@ -16595,6 +16866,24 @@
       "ice_cream_type": "雙口味",
       "ice_cream_tags": [
         "ice",
+        "twoice"
+      ]
+    },
+    {
+      "store_id": "026489",
+      "service_id": "18880",
+      "name": "全家龍潭龍昌店",
+      "city": "桃園市",
+      "district": "龍潭區",
+      "postal_code": "325",
+      "road": "大昌路二段",
+      "address": "桃園市龍潭區大昌路二段８０號",
+      "address_normalized": "桃園市龍潭區大昌路二段80號",
+      "lat": 24.86651,
+      "lng": 121.221508,
+      "phone": "03-4797183",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
         "twoice"
       ]
     },
@@ -16875,9 +17164,9 @@
       "lat": 24.91311,
       "lng": 121.129372,
       "phone": "03-4851441",
-      "ice_cream_type": "單口味",
+      "ice_cream_type": "雙口味",
       "ice_cream_tags": [
-        "icecream"
+        "twoice"
       ]
     },
     {
@@ -17307,9 +17596,9 @@
       "lat": 25.023668,
       "lng": 121.295314,
       "phone": "03-3585850",
-      "ice_cream_type": "單口味",
+      "ice_cream_type": "雙口味",
       "ice_cream_tags": [
-        "icecream"
+        "twoice"
       ]
     },
     {
@@ -17716,10 +18005,10 @@
       "lat": 25.021215,
       "lng": 121.290072,
       "phone": "03-2160387",
-      "ice_cream_type": "單口味",
+      "ice_cream_type": "雙口味",
       "ice_cream_tags": [
         "ice",
-        "icecream"
+        "twoice"
       ]
     },
     {
@@ -17812,24 +18101,6 @@
       "ice_cream_type": "有販售（官網未細分口味類型）",
       "ice_cream_tags": [
         "ice"
-      ]
-    },
-    {
-      "store_id": "017190",
-      "service_id": "52484",
-      "name": "全家龜山山鶯店",
-      "city": "桃園市",
-      "district": "龜山區",
-      "postal_code": "333",
-      "road": "山鶯路",
-      "address": "桃園市龜山區山鶯路４１號",
-      "address_normalized": "桃園市龜山區山鶯路41號",
-      "lat": 24.99081,
-      "lng": 121.323606,
-      "phone": "03-3595062",
-      "ice_cream_type": "雙口味",
-      "ice_cream_tags": [
-        "twoice"
       ]
     },
     {
@@ -18060,6 +18331,24 @@
       ]
     },
     {
+      "store_id": "026724",
+      "service_id": "15569",
+      "name": "全家龜山萬壽店",
+      "city": "桃園市",
+      "district": "龜山區",
+      "postal_code": "333",
+      "road": "萬壽路二段",
+      "address": "桃園市龜山區龜山村萬壽路二段６６２號６６２之１號一",
+      "address_normalized": "桃園市龜山區龜山村萬壽路二段662號662之1號一",
+      "lat": 24.999259,
+      "lng": 121.345662,
+      "phone": "03-3501272",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "twoice"
+      ]
+    },
+    {
       "store_id": "019786",
       "service_id": "19670",
       "name": "全家八德德富店",
@@ -18208,6 +18497,24 @@
       "ice_cream_tags": [
         "ice",
         "twoice"
+      ]
+    },
+    {
+      "store_id": "024350",
+      "service_id": "60865",
+      "name": "全家八德金順店",
+      "city": "桃園市",
+      "district": "八德區",
+      "postal_code": "334",
+      "road": "介壽路二段",
+      "address": "桃園市八德區介壽路二段１０２４號１樓",
+      "address_normalized": "桃園市八德區介壽路二段1024號1樓",
+      "lat": 24.933102,
+      "lng": 121.297321,
+      "phone": "03-4516327",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "icecream"
       ]
     },
     {
@@ -18730,9 +19037,10 @@
       "lat": 25.05461,
       "lng": 121.283307,
       "phone": "03-3215704",
-      "ice_cream_type": "有販售（官網未細分口味類型）",
+      "ice_cream_type": "雙口味",
       "ice_cream_tags": [
-        "ice"
+        "ice",
+        "twoice"
       ]
     },
     {
@@ -22639,6 +22947,24 @@
       ]
     },
     {
+      "store_id": "024705",
+      "service_id": "64705",
+      "name": "全家台中福人店",
+      "city": "台中市",
+      "district": "南區",
+      "postal_code": "402",
+      "road": "樹義六巷",
+      "address": "台中市南區樹義六巷３之２號１樓",
+      "address_normalized": "台中市南區樹義六巷3之2號1樓",
+      "lat": 24.10886,
+      "lng": 120.650929,
+      "phone": "04-22651741",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "twoice"
+      ]
+    },
+    {
       "store_id": "024902",
       "service_id": "60448",
       "name": "全家台中中山壹店",
@@ -22801,10 +23127,10 @@
       "lat": 24.148935,
       "lng": 120.662869,
       "phone": "04-23014035",
-      "ice_cream_type": "單口味",
+      "ice_cream_type": "雙口味",
       "ice_cream_tags": [
         "ice",
-        "icecream"
+        "twoice"
       ]
     },
     {
@@ -22935,6 +23261,42 @@
       "ice_cream_type": "單口味",
       "ice_cream_tags": [
         "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "026179",
+      "service_id": "55582",
+      "name": "全家台中五權五店",
+      "city": "台中市",
+      "district": "西區",
+      "postal_code": "403",
+      "road": "五權五街",
+      "address": "台中市西區五權五街１４３號１樓",
+      "address_normalized": "台中市西區五權五街143號1樓",
+      "lat": 24.136454,
+      "lng": 120.659433,
+      "phone": "04-23750622",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "twoice"
+      ]
+    },
+    {
+      "store_id": "026301",
+      "service_id": "66301",
+      "name": "全家勤美術館店",
+      "city": "台中市",
+      "district": "西區",
+      "postal_code": "403",
+      "road": "公益路",
+      "address": "台中市西區民龍里公益路６８號",
+      "address_normalized": "台中市西區民龍里公益路68號",
+      "lat": 24.150998,
+      "lng": 120.663946,
+      "phone": "04-23215773",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
         "icecream"
       ]
     },
@@ -23392,6 +23754,24 @@
       ]
     },
     {
+      "store_id": "025827",
+      "service_id": "53487",
+      "name": "全家台中新東義店",
+      "city": "台中市",
+      "district": "北區",
+      "postal_code": "404",
+      "road": "青島路一段",
+      "address": "台中市北區賴旺里青島路一段１２號",
+      "address_normalized": "台中市北區賴旺里青島路一段12號",
+      "lat": 24.173092,
+      "lng": 120.673942,
+      "phone": "04-22913297",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "twoice"
+      ]
+    },
+    {
       "store_id": "025897",
       "service_id": "64383",
       "name": "全家台中英國店",
@@ -23426,6 +23806,24 @@
       "ice_cream_type": "單口味",
       "ice_cream_tags": [
         "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "026440",
+      "service_id": "66440",
+      "name": "全家台中美滿店",
+      "city": "台中市",
+      "district": "北區",
+      "postal_code": "404",
+      "road": "學士路",
+      "address": "台中市北區學士路２５１號",
+      "address_normalized": "台中市北區學士路251號",
+      "lat": 24.160589,
+      "lng": 120.680815,
+      "phone": "04-22024977",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
         "icecream"
       ]
     },
@@ -23706,10 +24104,10 @@
       "lat": 24.19733,
       "lng": 120.683598,
       "phone": "04-24212766",
-      "ice_cream_type": "單口味",
+      "ice_cream_type": "雙口味",
       "ice_cream_tags": [
         "ice",
-        "icecream"
+        "twoice"
       ]
     },
     {
@@ -23822,6 +24220,24 @@
       "ice_cream_type": "有販售（官網未細分口味類型）",
       "ice_cream_tags": [
         "ice"
+      ]
+    },
+    {
+      "store_id": "023868",
+      "service_id": "63226",
+      "name": "全家台中東豐店",
+      "city": "台中市",
+      "district": "北屯區",
+      "postal_code": "406",
+      "road": "豐樂路",
+      "address": "台中市北屯區豐樂路２１－８號",
+      "address_normalized": "台中市北屯區豐樂路21-8號",
+      "lat": 24.192988261191516,
+      "lng": 120.69036098776625,
+      "phone": "04-24227646",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "twoice"
       ]
     },
     {
@@ -24126,6 +24542,24 @@
       ]
     },
     {
+      "store_id": "018260",
+      "service_id": "58260",
+      "name": "全家台中安和店",
+      "city": "台中市",
+      "district": "西屯區",
+      "postal_code": "407",
+      "road": "安和路",
+      "address": "台中市西屯區安和路９９之３８號",
+      "address_normalized": "台中市西屯區安和路99之38號",
+      "lat": 24.171982,
+      "lng": 120.620731,
+      "phone": "04-23588123",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "twoice"
+      ]
+    },
+    {
       "store_id": "018873",
       "service_id": "58873",
       "name": "全家台中陽光店",
@@ -24290,10 +24724,10 @@
       "lat": 24.157936,
       "lng": 120.647636,
       "phone": "04-23101028",
-      "ice_cream_type": "單口味",
+      "ice_cream_type": "雙口味",
       "ice_cream_tags": [
         "ice",
-        "icecream"
+        "twoice"
       ]
     },
     {
@@ -24575,10 +25009,9 @@
       "lat": 24.170961,
       "lng": 120.641547,
       "phone": "04-24521577",
-      "ice_cream_type": "單口味",
+      "ice_cream_type": "有販售（官網未細分口味類型）",
       "ice_cream_tags": [
-        "ice",
-        "icecream"
+        "ice"
       ]
     },
     {
@@ -24670,10 +25103,10 @@
       "lat": 24.1829337,
       "lng": 120.64609244,
       "phone": "04-24524863",
-      "ice_cream_type": "單口味",
+      "ice_cream_type": "雙口味",
       "ice_cream_tags": [
         "ice",
-        "icecream"
+        "twoice"
       ]
     },
     {
@@ -24692,6 +25125,24 @@
       "ice_cream_type": "單口味",
       "ice_cream_tags": [
         "ice",
+        "icecream"
+      ]
+    },
+    {
+      "store_id": "026406",
+      "service_id": "66406",
+      "name": "全家台中金福和店",
+      "city": "台中市",
+      "district": "西屯區",
+      "postal_code": "407",
+      "road": "工業區三十八路",
+      "address": "台中市西屯區工業區三十八路３號",
+      "address_normalized": "台中市西屯區工業區三十八路3號",
+      "lat": 24.17568,
+      "lng": 120.589036,
+      "phone": "04-23592403",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
         "icecream"
       ]
     },
@@ -25158,6 +25609,24 @@
       "lat": 24.137681,
       "lng": 120.651859,
       "phone": "04-24739731",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "twoice"
+      ]
+    },
+    {
+      "store_id": "026382",
+      "service_id": "58820",
+      "name": "全家台中保安店",
+      "city": "台中市",
+      "district": "南屯區",
+      "postal_code": "408",
+      "road": "保安十街",
+      "address": "台中市南屯區保安十街１６６號",
+      "address_normalized": "台中市南屯區保安十街166號",
+      "lat": 24.148598,
+      "lng": 120.608874,
+      "phone": "04-23500203",
       "ice_cream_type": "雙口味",
       "ice_cream_tags": [
         "twoice"
@@ -26014,6 +26483,24 @@
       ]
     },
     {
+      "store_id": "026151",
+      "service_id": "13085",
+      "name": "全家大里立仁店",
+      "city": "台中市",
+      "district": "大里區",
+      "postal_code": "412",
+      "road": "立仁路",
+      "address": "台中市大里區新仁里立仁路８３號、８５號１樓",
+      "address_normalized": "台中市大里區新仁里立仁路83號、85號1樓",
+      "lat": 24.107704,
+      "lng": 120.703721,
+      "phone": "04-22777327",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "icecream"
+      ]
+    },
+    {
       "store_id": "026407",
       "service_id": "55815",
       "name": "全家大里新光店",
@@ -26217,6 +26704,24 @@
       "ice_cream_tags": [
         "twoice",
         "famiice"
+      ]
+    },
+    {
+      "store_id": "023260",
+      "service_id": "53882",
+      "name": "全家烏日新明道店",
+      "city": "台中市",
+      "district": "烏日區",
+      "postal_code": "414",
+      "road": "信義街",
+      "address": "台中市烏日區信義街１５７號",
+      "address_normalized": "台中市烏日區信義街157號",
+      "lat": 24.10452,
+      "lng": 120.639113,
+      "phone": "04-23372835",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "twoice"
       ]
     },
     {
@@ -27056,9 +27561,10 @@
       "lat": 24.208594,
       "lng": 120.711348,
       "phone": "04-25360977",
-      "ice_cream_type": "有販售（官網未細分口味類型）",
+      "ice_cream_type": "單口味",
       "ice_cream_tags": [
-        "ice"
+        "ice",
+        "icecream"
       ]
     },
     {
@@ -27317,10 +27823,10 @@
       "lat": 24.227445,
       "lng": 120.652022,
       "phone": "04-25604971",
-      "ice_cream_type": "單口味",
+      "ice_cream_type": "雙口味",
       "ice_cream_tags": [
         "ice",
-        "icecream"
+        "twoice"
       ]
     },
     {
@@ -27675,10 +28181,9 @@
       "lat": 24.231511,
       "lng": 120.558302,
       "phone": "04-26363035",
-      "ice_cream_type": "單口味",
+      "ice_cream_type": "有販售（官網未細分口味類型）",
       "ice_cream_tags": [
-        "ice",
-        "icecream"
+        "ice"
       ]
     },
     {
@@ -28751,6 +29256,24 @@
       ]
     },
     {
+      "store_id": "025371",
+      "service_id": "14976",
+      "name": "全家彰化建台店",
+      "city": "彰化縣",
+      "district": "彰化市",
+      "postal_code": "500",
+      "road": "中興路",
+      "address": "彰化縣彰化市中興路１０３－８號１樓",
+      "address_normalized": "彰化縣彰化市中興路103-8號1樓",
+      "lat": 24.0697865,
+      "lng": 120.5484499,
+      "phone": "04-7113410",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "icecream"
+      ]
+    },
+    {
       "store_id": "025439",
       "service_id": "64379",
       "name": "全家彰化旭光店",
@@ -28785,6 +29308,24 @@
       "ice_cream_type": "雙口味",
       "ice_cream_tags": [
         "twoice"
+      ]
+    },
+    {
+      "store_id": "026399",
+      "service_id": "66399",
+      "name": "全家彰化天辰店",
+      "city": "彰化縣",
+      "district": "彰化市",
+      "postal_code": "500",
+      "road": "天祥路",
+      "address": "彰化縣彰化市天祥路２４１號",
+      "address_normalized": "彰化縣彰化市天祥路241號",
+      "lat": 24.0633244257,
+      "lng": 120.5334903745,
+      "phone": "04-7517883",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "icecream"
       ]
     },
     {
@@ -29508,6 +30049,24 @@
       ]
     },
     {
+      "store_id": "025248",
+      "service_id": "53609",
+      "name": "全家員林安迪店",
+      "city": "彰化縣",
+      "district": "員林市",
+      "postal_code": "510",
+      "road": "員集路二段",
+      "address": "彰化縣員林市員集路二段８２號",
+      "address_normalized": "彰化縣員林市員集路二段82號",
+      "lat": 23.937862,
+      "lng": 120.5765427,
+      "phone": "04-8336605",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "twoice"
+      ]
+    },
+    {
       "store_id": "026022",
       "service_id": "62668",
       "name": "全家員林圓林園店",
@@ -29955,10 +30514,9 @@
       "lat": 23.8530427,
       "lng": 120.4950179,
       "phone": "04-8897642",
-      "ice_cream_type": "雙口味",
+      "ice_cream_type": "有販售（官網未細分口味類型）",
       "ice_cream_tags": [
-        "ice",
-        "twoice"
+        "ice"
       ]
     },
     {
@@ -30164,10 +30722,10 @@
       "lat": 23.918108217204974,
       "lng": 120.68271069080733,
       "phone": "049-2245016",
-      "ice_cream_type": "單口味",
+      "ice_cream_type": "雙口味",
       "ice_cream_tags": [
         "ice",
-        "icecream"
+        "twoice"
       ]
     },
     {
@@ -30428,10 +30986,10 @@
       "lat": 23.975,
       "lng": 120.69982,
       "phone": "049-2560184",
-      "ice_cream_type": "單口味",
+      "ice_cream_type": "雙口味",
       "ice_cream_tags": [
         "ice",
-        "icecream"
+        "twoice"
       ]
     },
     {
@@ -30638,6 +31196,24 @@
       "ice_cream_tags": [
         "ice",
         "icecream"
+      ]
+    },
+    {
+      "store_id": "025157",
+      "service_id": "64242",
+      "name": "全家埔里金門店",
+      "city": "南投縣",
+      "district": "埔里鎮",
+      "postal_code": "545",
+      "road": "北環路",
+      "address": "南投縣埔里鎮北環路５６號１樓（如圖）及２樓兩個房間",
+      "address_normalized": "南投縣埔里鎮北環路56號1樓（如圖）及2樓兩個房間",
+      "lat": 23.966635,
+      "lng": 120.972078,
+      "phone": "049-2422582",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "twoice"
       ]
     },
     {
@@ -30991,10 +31567,10 @@
       "lat": 23.734691,
       "lng": 120.765617,
       "phone": "049-2751545",
-      "ice_cream_type": "單口味",
+      "ice_cream_type": "雙口味",
       "ice_cream_tags": [
         "ice",
-        "icecream"
+        "twoice"
       ]
     },
     {
@@ -31164,6 +31740,24 @@
       "ice_cream_type": "雙口味",
       "ice_cream_tags": [
         "ice",
+        "twoice"
+      ]
+    },
+    {
+      "store_id": "022780",
+      "service_id": "62780",
+      "name": "全家虎尾飛揚店",
+      "city": "雲林縣",
+      "district": "虎尾鎮",
+      "postal_code": "632",
+      "road": "無路名店鋪",
+      "address": "雲林縣虎尾鎮穎川里頂南２４號",
+      "address_normalized": "雲林縣虎尾鎮穎川里頂南24號",
+      "lat": 23.694685,
+      "lng": 120.420437,
+      "phone": "05-6329718",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
         "twoice"
       ]
     },
@@ -31350,10 +31944,10 @@
       "lat": 23.67561,
       "lng": 120.25527,
       "phone": "05-6993185",
-      "ice_cream_type": "單口味",
+      "ice_cream_type": "雙口味",
       "ice_cream_tags": [
         "ice",
-        "icecream"
+        "twoice"
       ]
     },
     {
@@ -31671,10 +32265,10 @@
       "lat": 23.761618,
       "lng": 120.619612,
       "phone": "05-5898442",
-      "ice_cream_type": "單口味",
+      "ice_cream_type": "雙口味",
       "ice_cream_tags": [
         "ice",
-        "icecream"
+        "twoice"
       ]
     },
     {
@@ -32864,9 +33458,10 @@
       "lat": 23.555791,
       "lng": 120.347812,
       "phone": "05-3740992",
-      "ice_cream_type": "有販售（官網未細分口味類型）",
+      "ice_cream_type": "單口味",
       "ice_cream_tags": [
-        "ice"
+        "ice",
+        "icecream"
       ]
     },
     {
@@ -33096,6 +33691,24 @@
       ]
     },
     {
+      "store_id": "026366",
+      "service_id": "54139",
+      "name": "全家布袋金滿店",
+      "city": "嘉義縣",
+      "district": "布袋鎮",
+      "postal_code": "625",
+      "road": "無路名店鋪",
+      "address": "嘉義縣布袋鎮永安里２０７號１樓",
+      "address_normalized": "嘉義縣布袋鎮永安里207號1樓",
+      "lat": 23.3733888773227,
+      "lng": 120.186328086477,
+      "phone": "05-3477739",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "twoice"
+      ]
+    },
+    {
       "store_id": "019520",
       "service_id": "17979",
       "name": "全家台南康樂二店",
@@ -33316,9 +33929,10 @@
       "lat": 22.98258114,
       "lng": 120.23700247,
       "phone": "06-2897438",
-      "ice_cream_type": "有販售（官網未細分口味類型）",
+      "ice_cream_type": "雙口味",
       "ice_cream_tags": [
-        "ice"
+        "ice",
+        "twoice"
       ]
     },
     {
@@ -35635,25 +36249,6 @@
       ]
     },
     {
-      "store_id": "018172",
-      "service_id": "19682",
-      "name": "全家柳營敏惠店",
-      "city": "台南市",
-      "district": "柳營區",
-      "postal_code": "736",
-      "road": "中山東路二段",
-      "address": "台南市柳營區中山東路二段１１１６號",
-      "address_normalized": "台南市柳營區中山東路二段1116號",
-      "lat": 23.279847,
-      "lng": 120.329726,
-      "phone": "06-6224748",
-      "ice_cream_type": "雙口味、特殊造型",
-      "ice_cream_tags": [
-        "twoice",
-        "famiice"
-      ]
-    },
-    {
       "store_id": "026190",
       "service_id": "66190",
       "name": "全家柳營東昇店",
@@ -35669,6 +36264,25 @@
       "ice_cream_type": "單口味",
       "ice_cream_tags": [
         "icecream"
+      ]
+    },
+    {
+      "store_id": "026527",
+      "service_id": "19682",
+      "name": "全家柳營敏惠店",
+      "city": "台南市",
+      "district": "柳營區",
+      "postal_code": "736",
+      "road": "中山東路二段",
+      "address": "台南市柳營區中山東路二段１１１６號",
+      "address_normalized": "台南市柳營區中山東路二段1116號",
+      "lat": 23.279847,
+      "lng": 120.329726,
+      "phone": "06-6224748",
+      "ice_cream_type": "雙口味、特殊造型",
+      "ice_cream_tags": [
+        "twoice",
+        "famiice"
       ]
     },
     {
@@ -37754,10 +38368,9 @@
       "lat": 22.727591213356376,
       "lng": 120.2986210036354,
       "phone": "07-3646408",
-      "ice_cream_type": "單口味",
+      "ice_cream_type": "有販售（官網未細分口味類型）",
       "ice_cream_tags": [
-        "ice",
-        "icecream"
+        "ice"
       ]
     },
     {
@@ -41473,6 +42086,24 @@
       ]
     },
     {
+      "store_id": "023670",
+      "service_id": "59029",
+      "name": "全家礁溪關帝店",
+      "city": "宜蘭縣",
+      "district": "礁溪鄉",
+      "postal_code": "262",
+      "road": "礁溪路四段",
+      "address": "宜蘭縣礁溪鄉礁溪路４段２６號１＆２樓",
+      "address_normalized": "宜蘭縣礁溪鄉礁溪路4段26號1＆2樓",
+      "lat": 24.818277,
+      "lng": 121.768663,
+      "phone": "03-9880064",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "icecream"
+      ]
+    },
+    {
       "store_id": "023682",
       "service_id": "57270",
       "name": "全家礁溪仁愛店",
@@ -41527,6 +42158,24 @@
       "ice_cream_tags": [
         "twoice",
         "famiice"
+      ]
+    },
+    {
+      "store_id": "022709",
+      "service_id": "12762",
+      "name": "全家壯圍吉祥店",
+      "city": "宜蘭縣",
+      "district": "壯圍鄉",
+      "postal_code": "263",
+      "road": "壯五路",
+      "address": "宜蘭縣壯圍鄉壯五路２７８號１樓",
+      "address_normalized": "宜蘭縣壯圍鄉壯五路278號1樓",
+      "lat": 24.746808,
+      "lng": 121.785007,
+      "phone": "03-9388144",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "twoice"
       ]
     },
     {
@@ -41678,6 +42327,24 @@
       "ice_cream_tags": [
         "twoice",
         "famiice"
+      ]
+    },
+    {
+      "store_id": "026397",
+      "service_id": "66397",
+      "name": "全家羅東博愛店",
+      "city": "宜蘭縣",
+      "district": "羅東鎮",
+      "postal_code": "265",
+      "road": "博愛路",
+      "address": "宜蘭縣羅東鎮博愛路１１０－３號一樓之部分",
+      "address_normalized": "宜蘭縣羅東鎮博愛路110-3號一樓之部分",
+      "lat": 24.670904,
+      "lng": 121.772573,
+      "phone": "03-9553542",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "twoice"
       ]
     },
     {
@@ -41847,6 +42514,42 @@
       "ice_cream_tags": [
         "ice",
         "twoice"
+      ]
+    },
+    {
+      "store_id": "023551",
+      "service_id": "14202",
+      "name": "全家冬山群英店",
+      "city": "宜蘭縣",
+      "district": "冬山鄉",
+      "postal_code": "269",
+      "road": "冬山路三段",
+      "address": "宜蘭縣冬山鄉冬山路三段５９５號",
+      "address_normalized": "宜蘭縣冬山鄉冬山路三段595號",
+      "lat": 24.665599,
+      "lng": 121.773446,
+      "phone": "03-9583538",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "twoice"
+      ]
+    },
+    {
+      "store_id": "023867",
+      "service_id": "54568",
+      "name": "全家冬山義新店",
+      "city": "宜蘭縣",
+      "district": "冬山鄉",
+      "postal_code": "269",
+      "road": "義成路三段",
+      "address": "宜蘭縣冬山鄉義成路三段４０９號",
+      "address_normalized": "宜蘭縣冬山鄉義成路三段409號",
+      "lat": 24.667395,
+      "lng": 121.767929,
+      "phone": "03-9587507",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "icecream"
       ]
     },
     {
@@ -42171,6 +42874,24 @@
       ]
     },
     {
+      "store_id": "023968",
+      "service_id": "19315",
+      "name": "全家新城民益店",
+      "city": "花蓮縣",
+      "district": "新城鄉",
+      "postal_code": "971",
+      "road": "嘉新路",
+      "address": "花蓮縣新城鄉嘉新村嘉新路４５號",
+      "address_normalized": "花蓮縣新城鄉嘉新村嘉新路45號",
+      "lat": 24.00662765,
+      "lng": 121.61309348,
+      "phone": "03-8225610",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "icecream"
+      ]
+    },
+    {
       "store_id": "024211",
       "service_id": "60220",
       "name": "全家新城富山店",
@@ -42206,6 +42927,24 @@
       "ice_cream_tags": [
         "ice",
         "icecream"
+      ]
+    },
+    {
+      "store_id": "026308",
+      "service_id": "18131",
+      "name": "全家新城太魯閣店",
+      "city": "花蓮縣",
+      "district": "新城鄉",
+      "postal_code": "971",
+      "road": "新興路",
+      "address": "花蓮縣新城鄉新城村新興路５３號１樓",
+      "address_normalized": "花蓮縣新城鄉新城村新興路53號1樓",
+      "lat": 24.13133258,
+      "lng": 121.6440375,
+      "phone": "03-8610632",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "twoice"
       ]
     },
     {
@@ -42997,6 +43736,24 @@
       "ice_cream_type": "有販售（官網未細分口味類型）",
       "ice_cream_tags": [
         "ice"
+      ]
+    },
+    {
+      "store_id": "024876",
+      "service_id": "63211",
+      "name": "全家澎湖武聖店",
+      "city": "澎湖縣",
+      "district": "馬公市",
+      "postal_code": "880",
+      "road": "陽明路",
+      "address": "澎湖縣馬公市陽明路２５號一樓",
+      "address_normalized": "澎湖縣馬公市陽明路25號一樓",
+      "lat": 23.57271,
+      "lng": 119.574886,
+      "phone": "06-9262411",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "icecream"
       ]
     },
     {
