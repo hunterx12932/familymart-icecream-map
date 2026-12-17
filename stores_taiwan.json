@@ -426,8 +426,8 @@
     "金門縣": 9,
     "連江縣": 4
   },
-  "updated_at": "2026-12-10T18:12:53+08:00",
-  "total_stores_scanned": 4547,
+  "updated_at": "2026-12-17T10:05:18+08:00",
+  "total_stores_scanned": 4546,
   "ice_cream_store_count": 2314,
   "district_counts": {
     "基隆市/仁愛區": 5,
@@ -16628,25 +16628,6 @@
       ]
     },
     {
-      "store_id": "024895",
-      "service_id": "61399",
-      "name": "全家平鎮東順店",
-      "city": "桃園市",
-      "district": "平鎮區",
-      "postal_code": "324",
-      "road": "平東路",
-      "address": "桃園市平鎮區平東路５７１號１樓",
-      "address_normalized": "桃園市平鎮區平東路571號1樓",
-      "lat": 24.91266,
-      "lng": 121.242597,
-      "phone": "03-4501388",
-      "ice_cream_type": "單口味",
-      "ice_cream_tags": [
-        "ice",
-        "icecream"
-      ]
-    },
-    {
       "store_id": "025913",
       "service_id": "11608",
       "name": "全家平鎮大仁店",
@@ -16681,6 +16662,25 @@
       "ice_cream_tags": [
         "twoice",
         "famiice"
+      ]
+    },
+    {
+      "store_id": "026459",
+      "service_id": "61399",
+      "name": "全家平鎮東順店",
+      "city": "桃園市",
+      "district": "平鎮區",
+      "postal_code": "324",
+      "road": "平東路",
+      "address": "桃園市平鎮區平東路５７１號１樓",
+      "address_normalized": "桃園市平鎮區平東路571號1樓",
+      "lat": 24.91266,
+      "lng": 121.242597,
+      "phone": "03-4501388",
+      "ice_cream_type": "單口味",
+      "ice_cream_tags": [
+        "ice",
+        "icecream"
       ]
     },
     {
@@ -20659,25 +20659,6 @@
       ]
     },
     {
-      "store_id": "021932",
-      "service_id": "61932",
-      "name": "全家湖口工業二店",
-      "city": "新竹縣",
-      "district": "湖口鄉",
-      "postal_code": "303",
-      "road": "工業一路",
-      "address": "新竹縣湖口鄉工業一路５５號",
-      "address_normalized": "新竹縣湖口鄉工業一路55號",
-      "lat": 24.868726000000002,
-      "lng": 121.027005,
-      "phone": "03-6960206",
-      "ice_cream_type": "雙口味",
-      "ice_cream_tags": [
-        "ice",
-        "twoice"
-      ]
-    },
-    {
       "store_id": "022376",
       "service_id": "15108",
       "name": "全家湖口成功店",
@@ -20788,6 +20769,25 @@
       "ice_cream_tags": [
         "ice",
         "icecream"
+      ]
+    },
+    {
+      "store_id": "026535",
+      "service_id": "61932",
+      "name": "全家湖口工業二店",
+      "city": "新竹縣",
+      "district": "湖口鄉",
+      "postal_code": "303",
+      "road": "工業一路",
+      "address": "新竹縣湖口鄉工業一路５５號",
+      "address_normalized": "新竹縣湖口鄉工業一路55號",
+      "lat": 24.868726000000002,
+      "lng": 121.027005,
+      "phone": "03-6960206",
+      "ice_cream_type": "雙口味",
+      "ice_cream_tags": [
+        "ice",
+        "twoice"
       ]
     },
     {
